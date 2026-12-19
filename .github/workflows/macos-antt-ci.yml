@@ -9,6 +9,10 @@ on:
   push:
   pull_request:
 
+concurrency:
+  group: macos-antt-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   macos-antt:
     runs-on: macos-15
@@ -17,13 +21,14 @@ jobs:
       run:
         working-directory: antt
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           sparse-checkout: |
             antt/crates
             antt/kernels
             antt/lib
             antt/fixtures
+            antt/tools/agda2antt
             antt/Cargo.toml
             antt/Cargo.lock
             antt/rust-toolchain.toml
