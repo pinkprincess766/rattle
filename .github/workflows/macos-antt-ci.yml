@@ -29,6 +29,7 @@ jobs:
             antt/lib
             antt/fixtures
             antt/tools/agda2antt
+            antt/third_party
             antt/Cargo.toml
             antt/Cargo.lock
             antt/rust-toolchain.toml
