@@ -1,0 +1,74 @@
+# Copyright 2026 Anthropic PBC
+# SPDX-License-Identifier: Apache-2.0
+
+# Lean macOS ARM64 check of antt: build, cache/build-id tests, fixture gate, and a
+# second run that must reuse the cache. Mathlib and other large trees are left out.
+name: macOS antt CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  macos-antt:
+    runs-on: macos-14
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: antt
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            antt/crates
+            antt/kernels
+            antt/lib
+            antt/fixtures
+            antt/Cargo.toml
+            antt/Cargo.lock
+            antt/rust-toolchain.toml
+            antt/rustfmt.toml
+          sparse-checkout-cone-mode: false
+
+      - name: Build antt
+        run: cargo build -p antt -p antt-core
+
+      - name: Cache and build-id tests
+        run: |
+          cargo test -p antt-elab --lib -- build_id
+          cargo test -p antt-elab --lib -- the_build_stamp_names_sources_and_executable
+
+      - name: Fixture gate
+        run: cargo test -p antt --test fixture_gate
+
+      - name: Second check uses the cache
+        run: |
+          set -euo pipefail
+          bin="$PWD/target/debug/antt"
+          cache="${RUNNER_TEMP}/antt-cache"
+          mkdir -p "$cache"
+          export ANTT_CACHE_DIR="$cache"
+          file=fixtures/surface/libraries/incr/src/Top.antt
+          "$bin" check "$file" > first.out 2> first.err
+          if grep -E 'cannot tell which build|/proc/self/exe|runs without the cache' first.err; then
+            echo "first run disabled the cache"
+            cat first.err
+            exit 1
+          fi
+          "$bin" check "$file" > second.out 2> second.err
+          if grep -E 'cannot tell which build|/proc/self/exe|runs without the cache' second.err; then
+            echo "second run disabled the cache"
+            cat second.err
+            exit 1
+          fi
+          if ! grep -E 'from the cache|loaded from the cache' second.out second.err; then
+            echo "second run did not report cache use"
+            echo "--- stdout ---"
+            cat second.out
+            echo "--- stderr ---"
+            cat second.err
+            exit 1
+          fi
+          echo "second run used the cache"
+          cat second.out
+          cat second.err

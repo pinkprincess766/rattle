@@ -449,23 +449,57 @@ fn build_stamp() -> &'static (String, Option<String>) {
 }
 
 /// The running executable's build id, in hex: the linker's own hash of the file it wrote, kept in
-/// a note inside the file ([`build_id_of`]). Read from the file the process was started from:
-/// `/proc/self/exe` opens that file even after a rebuild has put another at its path. `Err`: why
-/// there is none to read, and what to do about it.
+/// the file ([`build_id_of`]). Read from the file the process was started from: on Linux,
+/// `/proc/self/exe` opens that file even after a rebuild has put another at its path; elsewhere,
+/// [`std::env::current_exe`]. The stamp is computed once per process, so a later replacement of
+/// the path does not change the id this run uses. `Err`: why there is none to read, and what to
+/// do about it.
 fn linker_build_id() -> Result<String, String> {
-    let mut exe = std::fs::File::open("/proc/self/exe").map_err(|e| {
-        format!("it cannot open its own executable to read the build id (/proc/self/exe: {e}). antt finds its executable through /proc, as on Linux: on a system without it there is no cache")
-    })?;
+    let mut exe = open_running_executable()?;
     build_id_of(&mut exe).ok_or_else(|| {
-        "its executable has no build id that antt can read, which is the one a linker writes into a 64-bit little-endian ELF file. antt's cargo build asks for one on Linux (crates/antt/build.rs); under another build system, pass -Wl,--build-id to the compiler driver that links".to_string()
+        if cfg!(target_os = "linux") {
+            "its executable has no build id that antt can read, which is the one a linker writes into a 64-bit little-endian ELF file. antt's cargo build asks for one on Linux (crates/antt/build.rs); under another build system, pass -Wl,--build-id to the compiler driver that links".to_string()
+        } else {
+            "its executable has no build id that antt can read, which on this system is the UUID in a Mach-O LC_UUID load command. The default macOS linker writes one; under another linker, ask it for a UUID".to_string()
+        }
     })
+}
+
+/// The file this process was started from. Linux keeps `/proc/self/exe`, which still names the
+/// original inode after a rebuild. Other systems ask [`std::env::current_exe`].
+fn open_running_executable() -> Result<std::fs::File, String> {
+    #[cfg(target_os = "linux")]
+    {
+        std::fs::File::open("/proc/self/exe").map_err(|e| {
+            format!("it cannot open its own executable to read the build id (/proc/self/exe: {e}). antt finds its executable through /proc, as on Linux: on a system without it there is no cache")
+        })
+    }
+    #[cfg(not(target_os = "linux"))]
+    {
+        let path = std::env::current_exe().map_err(|e| {
+            format!("it cannot find its own executable to read the build id (current_exe: {e})")
+        })?;
+        std::fs::File::open(&path).map_err(|e| {
+            format!(
+                "it cannot open its own executable to read the build id ({}: {e})",
+                path.display()
+            )
+        })
+    }
+}
+
+/// The build id of an executable, in hex: the GNU build id of a 64-bit little-endian ELF file, or
+/// the `LC_UUID` of a Mach-O file (thin or fat). `None` for any other file, for one linked without
+/// such an id, and for one whose headers do not hold together.
+fn build_id_of(file: &mut (impl std::io::Read + std::io::Seek)) -> Option<String> {
+    elf_gnu_build_id_of(file).or_else(|| macho_uuid_of(file))
 }
 
 /// The GNU build id of a 64-bit little-endian ELF file, in hex; `None` for any other file, for one
 /// linked without a build id, and for one whose headers do not hold together. It is the note
 /// named `GNU` of type 3 in a `PT_NOTE` segment. Three reads where the first such segment holds it:
 /// the file header, the table of program headers, the segment.
-fn build_id_of(file: &mut (impl std::io::Read + std::io::Seek)) -> Option<String> {
+fn elf_gnu_build_id_of(file: &mut (impl std::io::Read + std::io::Seek)) -> Option<String> {
     use std::io::SeekFrom;
     let u16_at =
         |b: &[u8], at: usize| Some(u16::from_le_bytes(b.get(at..at + 2)?.try_into().ok()?));
@@ -534,6 +568,184 @@ fn build_id_among(notes: &[u8], to: usize) -> Option<String> {
             return Some(id.iter().map(|b| format!("{b:02x}")).collect());
         }
         p = pad(contents + len)?;
+    }
+}
+
+/// The UUID of a Mach-O file, in hex: the 16 bytes of its `LC_UUID` load command. Thin 32- and
+/// 64-bit files of either byte order, and fat files that hold them. A fat file prefers the slice
+/// of this process's CPU, then any other slice that has a UUID.
+fn macho_uuid_of(file: &mut (impl std::io::Read + std::io::Seek)) -> Option<String> {
+    use std::io::SeekFrom;
+    file.seek(SeekFrom::Start(0)).ok()?;
+    let mut magic = [0u8; 4];
+    file.read_exact(&mut magic).ok()?;
+    match magic {
+        [0xca, 0xfe, 0xba, 0xbe] => fat_macho_uuid_of(file, false, false),
+        [0xbe, 0xba, 0xfe, 0xca] => fat_macho_uuid_of(file, true, false),
+        [0xca, 0xfe, 0xba, 0xbf] => fat_macho_uuid_of(file, false, true),
+        [0xbf, 0xba, 0xfe, 0xca] => fat_macho_uuid_of(file, true, true),
+        _ => thin_macho_uuid_of(file, 0, None),
+    }
+}
+
+/// The UUID of one thin Mach-O image that starts at `offset`. `limit`: the slice's size in a fat
+/// file, so a load-command table cannot run into the next slice.
+fn thin_macho_uuid_of(
+    file: &mut (impl std::io::Read + std::io::Seek),
+    offset: u64,
+    limit: Option<u64>,
+) -> Option<String> {
+    use std::io::SeekFrom;
+    file.seek(SeekFrom::Start(offset)).ok()?;
+    let mut magic = [0u8; 4];
+    file.read_exact(&mut magic).ok()?;
+    let (le, wide) = match magic {
+        [0xce, 0xfa, 0xed, 0xfe] => (true, false),
+        [0xfe, 0xed, 0xfa, 0xce] => (false, false),
+        [0xcf, 0xfa, 0xed, 0xfe] => (true, true),
+        [0xfe, 0xed, 0xfa, 0xcf] => (false, true),
+        _ => return None,
+    };
+    let header = if wide { 32usize } else { 28 };
+    let mut rest = vec![0u8; header - 4];
+    file.read_exact(&mut rest).ok()?;
+    let ncmds = usize::try_from(u32_endian(&rest, 12, le)?).ok()?;
+    let sizeofcmds = usize::try_from(u32_endian(&rest, 16, le)?).ok()?;
+    // (a dozen or so commands; a table past this size is not read)
+    if ncmds == 0 || ncmds > 4096 || sizeofcmds > 1 << 20 || sizeofcmds < ncmds.checked_mul(8)? {
+        return None;
+    }
+    if let Some(size) = limit {
+        let need = u64::try_from(header.checked_add(sizeofcmds)?).ok()?;
+        if need > size {
+            return None;
+        }
+    }
+    let mut cmds = vec![0u8; sizeofcmds];
+    file.read_exact(&mut cmds).ok()?;
+    const LC_UUID: u32 = 0x1b;
+    let mut at = 0usize;
+    for _ in 0..ncmds {
+        let cmd = u32_endian(&cmds, at, le)?;
+        let cmdsize = usize::try_from(u32_endian(&cmds, at.checked_add(4)?, le)?).ok()?;
+        if cmdsize < 8 {
+            return None;
+        }
+        let end = at.checked_add(cmdsize)?;
+        if end > cmds.len() {
+            return None;
+        }
+        if cmd == LC_UUID {
+            // cmd, cmdsize, uuid[16]
+            if cmdsize < 24 {
+                return None;
+            }
+            let uuid = cmds.get(at.checked_add(8)?..at.checked_add(24)?)?;
+            return Some(uuid.iter().map(|b| format!("{b:02x}")).collect());
+        }
+        at = end;
+    }
+    None
+}
+
+/// The UUID of a slice of a fat Mach-O file. The fat header has already been identified; `le` and
+/// `wide` are its byte order and whether each `fat_arch` holds 64-bit offsets.
+fn fat_macho_uuid_of(
+    file: &mut (impl std::io::Read + std::io::Seek),
+    le: bool,
+    wide: bool,
+) -> Option<String> {
+    let mut nbuf = [0u8; 4];
+    file.read_exact(&mut nbuf).ok()?;
+    let nfat = usize::try_from(if le {
+        u32::from_le_bytes(nbuf)
+    } else {
+        u32::from_be_bytes(nbuf)
+    })
+    .ok()?;
+    if nfat == 0 || nfat > 32 {
+        return None;
+    }
+    let entry = if wide { 32usize } else { 20 };
+    let mut table = vec![0u8; entry.checked_mul(nfat)?];
+    file.read_exact(&mut table).ok()?;
+    let mut slices = Vec::with_capacity(nfat);
+    for i in 0..nfat {
+        let base = i.checked_mul(entry)?;
+        let cputype = u32_endian(&table, base, le)?;
+        let (offset, size) = if wide {
+            (
+                u64_endian(&table, base.checked_add(8)?, le)?,
+                u64_endian(&table, base.checked_add(16)?, le)?,
+            )
+        } else {
+            (
+                u64::from(u32_endian(&table, base.checked_add(8)?, le)?),
+                u64::from(u32_endian(&table, base.checked_add(12)?, le)?),
+            )
+        };
+        slices.push((cputype, offset, size));
+    }
+    let prefer = host_macho_cpu_type();
+    let ordered = slices
+        .iter()
+        .filter(|s| s.0 == prefer)
+        .chain(slices.iter().filter(|s| s.0 != prefer));
+    for &(_, offset, size) in ordered {
+        if size < 28 {
+            continue;
+        }
+        if let Some(id) = thin_macho_uuid_of(file, offset, Some(size)) {
+            return Some(id);
+        }
+    }
+    None
+}
+
+fn u32_endian(b: &[u8], at: usize, le: bool) -> Option<u32> {
+    let bytes: [u8; 4] = b.get(at..at.checked_add(4)?)?.try_into().ok()?;
+    Some(if le {
+        u32::from_le_bytes(bytes)
+    } else {
+        u32::from_be_bytes(bytes)
+    })
+}
+
+fn u64_endian(b: &[u8], at: usize, le: bool) -> Option<u64> {
+    let bytes: [u8; 8] = b.get(at..at.checked_add(8)?)?.try_into().ok()?;
+    Some(if le {
+        u64::from_le_bytes(bytes)
+    } else {
+        u64::from_be_bytes(bytes)
+    })
+}
+
+/// The Mach-O `cputype` of this process, used to pick a slice of a fat file.
+fn host_macho_cpu_type() -> u32 {
+    #[cfg(target_arch = "aarch64")]
+    {
+        0x0100_000c
+    }
+    #[cfg(target_arch = "x86_64")]
+    {
+        0x0100_0007
+    }
+    #[cfg(target_arch = "x86")]
+    {
+        7
+    }
+    #[cfg(target_arch = "arm")]
+    {
+        12
+    }
+    #[cfg(not(any(
+        target_arch = "aarch64",
+        target_arch = "x86_64",
+        target_arch = "x86",
+        target_arch = "arm"
+    )))]
+    {
+        0
     }
 }
 
@@ -6488,10 +6700,138 @@ mod header_tests {
         assert_eq!(read(b"#!/bin/sh\n".to_vec()), None);
     }
 
+    /// The Mach-O build id is the 16 bytes of `LC_UUID`, in a thin file of either width and byte
+    /// order and in a fat file; a file that has none, or does not hold together, gives none.
+    #[test]
+    fn a_macho_uuid_is_read_as_the_build_id() {
+        fn u32_bytes(v: u32, le: bool) -> [u8; 4] {
+            if le { v.to_le_bytes() } else { v.to_be_bytes() }
+        }
+        fn thin(le: bool, wide: bool, cmds: &[(u32, &[u8])]) -> Vec<u8> {
+            let magic: [u8; 4] = match (le, wide) {
+                (true, false) => [0xce, 0xfa, 0xed, 0xfe],
+                (false, false) => [0xfe, 0xed, 0xfa, 0xce],
+                (true, true) => [0xcf, 0xfa, 0xed, 0xfe],
+                (false, true) => [0xfe, 0xed, 0xfa, 0xcf],
+            };
+            let mut body = Vec::new();
+            for (cmd, payload) in cmds {
+                let cmdsize = 8 + payload.len();
+                body.extend(u32_bytes(*cmd, le));
+                body.extend(u32_bytes(cmdsize as u32, le));
+                body.extend(*payload);
+            }
+            let mut f = Vec::from(magic);
+            f.extend(u32_bytes(0, le)); // cputype
+            f.extend(u32_bytes(0, le)); // cpusubtype
+            f.extend(u32_bytes(2, le)); // filetype MH_EXECUTE
+            f.extend(u32_bytes(cmds.len() as u32, le));
+            f.extend(u32_bytes(body.len() as u32, le));
+            f.extend(u32_bytes(0, le)); // flags
+            if wide {
+                f.extend(u32_bytes(0, le)); // reserved
+            }
+            f.extend(body);
+            f
+        }
+        let read = |bytes: Vec<u8>| build_id_of(&mut std::io::Cursor::new(bytes));
+        let uuid: &[u8] = &[
+            0x01, 0x23, 0x45, 0x67, 0x89, 0xab, 0xcd, 0xef, 0xfe, 0xdc, 0xba, 0x98, 0x76, 0x54,
+            0x32, 0x10,
+        ];
+        let hex = "0123456789abcdeffedcba9876543210";
+        const LC_UUID: u32 = 0x1b;
+        const LC_SEGMENT: u32 = 0x19;
+        // thin 64-bit little-endian, UUID after another command
+        assert_eq!(
+            read(thin(
+                true,
+                true,
+                &[(LC_SEGMENT, &[0u8; 8]), (LC_UUID, uuid)]
+            ))
+            .as_deref(),
+            Some(hex)
+        );
+        // the other three thin magics
+        for (le, wide) in [(true, false), (false, false), (false, true)] {
+            assert_eq!(
+                read(thin(le, wide, &[(LC_UUID, uuid)])).as_deref(),
+                Some(hex),
+                "{le} {wide}"
+            );
+        }
+        // fat file: UUID in the second slice, after a slice that has none
+        let first = thin(true, true, &[(LC_SEGMENT, &[0u8; 8])]);
+        let second = thin(true, true, &[(LC_UUID, uuid)]);
+        let mut fat = vec![0xca, 0xfe, 0xba, 0xbe];
+        fat.extend(2u32.to_be_bytes());
+        let header = 8 + 20 * 2;
+        let first_at = header as u32;
+        let second_at = first_at + first.len() as u32;
+        for (cpu, at, size) in [
+            (7u32, first_at, first.len() as u32),
+            (0x0100_000c, second_at, second.len() as u32),
+        ] {
+            fat.extend(cpu.to_be_bytes());
+            fat.extend(0u32.to_be_bytes());
+            fat.extend(at.to_be_bytes());
+            fat.extend(size.to_be_bytes());
+            fat.extend(0u32.to_be_bytes());
+        }
+        fat.extend(&first);
+        fat.extend(&second);
+        assert_eq!(read(fat).as_deref(), Some(hex));
+        // fat 64-bit header, one slice
+        let slice = thin(true, true, &[(LC_UUID, uuid)]);
+        let mut fat64 = vec![0xca, 0xfe, 0xba, 0xbf];
+        fat64.extend(1u32.to_be_bytes());
+        let at = (8 + 32) as u64;
+        fat64.extend(0x0100_000cu32.to_be_bytes());
+        fat64.extend(0u32.to_be_bytes());
+        fat64.extend(at.to_be_bytes());
+        fat64.extend((slice.len() as u64).to_be_bytes());
+        fat64.extend(0u32.to_be_bytes());
+        fat64.extend(0u32.to_be_bytes());
+        fat64.extend(slice);
+        assert_eq!(read(fat64).as_deref(), Some(hex));
+        // missing UUID, empty command list is rejected as not holding together, truncated UUID
+        assert_eq!(read(thin(true, true, &[(LC_SEGMENT, &[0u8; 8])])), None);
+        let mut short = thin(true, true, &[(LC_UUID, uuid)]);
+        // shrink LC_UUID's cmdsize to 16, too small for a UUID
+        let cmdsize_at = 32 + 4;
+        short[cmdsize_at..cmdsize_at + 4].copy_from_slice(&16u32.to_le_bytes());
+        assert_eq!(read(short), None);
+        let whole = thin(true, true, &[(LC_UUID, uuid)]);
+        for cut in [0, 3, 8, 32, whole.len() - 1] {
+            assert_eq!(read(whole[..cut].to_vec()), None, "{cut}");
+        }
+        // cmdsize 0 would loop; refused
+        let mut zero = thin(true, true, &[(LC_UUID, uuid)]);
+        zero[32 + 4..32 + 8].copy_from_slice(&0u32.to_le_bytes());
+        assert_eq!(read(zero), None);
+        // ncmds that claims more commands than the table holds
+        let mut many = thin(true, true, &[(LC_SEGMENT, &[0u8; 8])]);
+        many[16..20].copy_from_slice(&2u32.to_le_bytes());
+        assert_eq!(read(many), None);
+        // fat slice whose stated size cannot hold the load commands
+        let slice = thin(true, true, &[(LC_UUID, uuid)]);
+        let mut tight = vec![0xca, 0xfe, 0xba, 0xbe];
+        tight.extend(1u32.to_be_bytes());
+        tight.extend(0x0100_000cu32.to_be_bytes());
+        tight.extend(0u32.to_be_bytes());
+        tight.extend(28u32.to_be_bytes());
+        tight.extend(32u32.to_be_bytes()); // size too small for header + UUID command
+        tight.extend(0u32.to_be_bytes());
+        tight.extend(slice);
+        assert_eq!(read(tight), None);
+        // an ELF file is still read as ELF, not as Mach-O
+        assert_eq!(read(b"#!/bin/sh\n".to_vec()), None);
+    }
+
     /// The build's stamp joins a hash of the sources with the executable's build id, and
     /// the hash covers this crate and the workspace crates it depends on, as `build.rs` reads
     /// them off the manifests: a new one changes this list, to be renewed knowingly.
-    #[cfg(target_os = "linux")]
+    #[cfg(any(target_os = "linux", target_os = "macos"))]
     #[test]
     fn the_build_stamp_names_sources_and_executable() {
         let (stamp, unidentified) = build_stamp();
