@@ -1,0 +1,26 @@
+mod demo where
+
+data Nat : Type 0 where
+  zero : Nat
+  suc : Nat → Nat
+
+add : Nat → Nat → Nat
+add zero m = m
+add (suc n) m = suc (add n m)
+
+two : Nat
+two = suc (suc zero)
+
+four : Nat
+four = suc (suc (suc (suc zero)))
+
+two_plus_two : Nat
+two_plus_two = add two two
+
+add_zero_left : (n : Nat) → Path Nat (add zero n) n
+unfolding add
+add_zero_left n = λ i. n
+
+two_plus_two_eq_four : Path Nat (add two two) four
+unfolding add two four
+two_plus_two_eq_four = λ i. four
