@@ -56,7 +56,7 @@ brew install bash coreutils findutils gnu-sed gawk grep
 
 ## CI results
 
-Primary source: combined macos-15 job on commit `7183509ea`, push run [52156369266](https://github.com/pinkprincess766/rattle/actions/runs/52156369266), job [161278884166](https://github.com/pinkprincess766/rattle/actions/runs/52156369266/job/161278884166). The matching pull-request job [161278906319](https://github.com/pinkprincess766/rattle/actions/runs/52156377123/job/161278906319) was cancelled after about 15 minutes with `runner_id` 0 while the push job held the runner. Feature-branch pushes no longer start a second macos-15 job.
+Primary source: combined macos-15 job on commit `7183509ea`, push run [52156369266](https://github.com/pinkprincess766/rattle/actions/runs/52156369266), job [161278884166](https://github.com/pinkprincess766/rattle/actions/runs/52156369266/job/161278884166). The matching pull-request job [161278906319](https://github.com/pinkprincess766/rattle/actions/runs/52156377123/job/161278906319) was cancelled after about 15 minutes with `runner_id` 0 while the push job held the runner. Feature-branch pushes no longer start a second macos-15 job. A later pull-request job on `f27712f8d` ([52168059933](https://github.com/pinkprincess766/rattle/actions/runs/52168059933)) was also cancelled after 15m 1s: GitHub reported that the hosted macOS arm64 runner was not acquired, and that macOS arm64 jobs may queue longer under capacity constraints.
 
 | Job | Runner | Result | Measured |
 |---|---|---|---|
