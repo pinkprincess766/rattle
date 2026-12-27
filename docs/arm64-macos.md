@@ -1,0 +1,78 @@
+# Rattle on ARM64 macOS
+
+This note is for the `pinkprincess766/rattle` fork. Upstream still targets x86-64 Linux with no glibc. The supported native slice on Apple Silicon is host tooling plus AnTT stage 0. A self-hosted `rattle` binary that emits Mach-O is not in this slice.
+
+CI numbers below are filled only from GitHub Actions logs. Empty cells mean that run has not finished.
+
+## What works
+
+| Piece | Status |
+|---|---|
+| `antt` builds and runs natively on ARM64 macOS | Already true after PR #1 (Mach-O `LC_UUID` cache). This change keeps that path. |
+| Host helpers (`rattle/bootstrap/host.sh`) | Detect Darwin, prefer Homebrew GNU tools, report CPU and memory without `/proc`. |
+| Native `antt` build from `bootstrap.sh` on Darwin | Builds the host binary. The Linux musl target is unchanged. |
+| Stage 0 (`reference/stage0/stage0.sh`) | AnTT, running natively, can compile a core-only program. The output is still x86-64 Linux ELF. |
+| `rattle/bootstrap/macos.sh` | Builds host `antt` if needed, then runs that stage 0 program. |
+
+## What does not work
+
+| Piece | Why |
+|---|---|
+| Self-hosted `rattle` on ARM64 macOS | Stage 1 writes an x86-64 Linux executable. Stages 2–5 have to run it. `bootstrap.sh` stops after stage 1 on Darwin. |
+| Native Mach-O / AArch64 codegen | The bootstrap backend (`bootstrap/backend`, `X64.antt`, ELF `Linker/Header.antt`) and the self-hosted backend emit x86-64 and ELF. |
+| Language target `aarch64-apple-darwin` | `BuildTarget` has only `X64Linux` (`x86_64-linux`). The driver hard-codes `TARGET = BuildTarget::X64Linux`. |
+| Darwin syscalls, 16 KiB pages, `libSystem` | Runtime listings call Linux (`RattleLinux.SystemCalls`, futex, `clone`, ELF loader). Apple Silicon uses 16 KiB pages; the x86-64 target record uses 4096. |
+| Verified backend theorem on ARM64 | Proofs are against the x86-64 processor model and Linux userland in `x86-model/`. |
+| `std` I/O programs on Darwin | `library/std/src/os/linux.rt` is Linux system calls. |
+| Full `./bootstrap.sh` | Needs to execute the stage 1 compiler. |
+| Bazel tests of Rattle programs | They need `build/rattle`. |
+
+## How the tree is tied to x86-64 Linux
+
+**Codegen.** Almost every compiler crate starts with `#![targets("x86_64-linux")]`. The bootstrap assembler is x86-64 (`bootstrap/backend/src/X64.antt`). The linker writes ELF (`0x7f ELF`, `e_machine` 62).
+
+**Syscalls and runtime.** `bootstrap/backend/src/Runtime.antt` installs Linux start, map, wait, wake and spawn listings. `library/os` uses futex-style wait/wake. `library/std` names Linux calls (`read`, `write`, `openat`, …).
+
+**ELF and musl.** `bootstrap/steps.sh` builds AnTT for `x86_64-unknown-linux-musl` on Linux and links with `rust-lld`. `bootstrap/for-musl.sh` forces that target. Darwin skips musl and builds host AnTT.
+
+**Inline asm.** The verified backend's theorem is about x86 `syscall`. `rattle/bootstrap/image/memory.rs` uses empty `asm!` for the AnTT image linked into `rattle`. AVX-512 appears in `rattle/examples/zlib/benchmark/build.sh`. AnTT uses SHA-NI only with a runtime fallback.
+
+**Bootstrap scripts.** They need Bash 4.4+, GNU `find -printf`, `sha256sum`, `od -w`, `xargs -a`, `nproc`, and on Linux `/proc/meminfo`. macOS `/bin/bash` is 3.2, so the stage 0 scripts use `#!/usr/bin/env bash` and Homebrew Bash.
+
+**CI.** `.github/workflows/macos-antt-ci.yml` covers AnTT only. `.github/workflows/macos-rattle-ci.yml` covers this Rattle slice.
+
+## How to build the supported slice
+
+On Apple Silicon:
+
+```sh
+brew install bash coreutils findutils gnu-sed gawk grep
+# Put Homebrew GNU tools and Bash first on PATH, as the CI workflow does.
+(cd antt && cargo build --release -p antt)
+(cd rattle && ./bootstrap/macos.sh)
+```
+
+`macos.sh` writes `rattle/build/macos-stage0/core_exit`. On Darwin that file is x86-64 Linux ELF and must not be executed as a native program. On x86-64 Linux the same script runs it and expects exit status 42.
+
+## CI results
+
+Filled from workflow `macOS rattle CI` after the run completes.
+
+| Job | Runner | Result | Notes |
+|---|---|---|---|
+| Linux host helpers | ubuntu-24.04 | pending | |
+| macOS ARM64 rattle slice | macos-15 | pending | |
+| macOS ARM64 rattle slice | macos-14 | pending | |
+
+## Roadmap
+
+1. Recognize `aarch64-apple-darwin` in `BuildTarget` without claiming a backend.
+2. AnTT stage 0 backend that emits AArch64 and Mach-O, with a Darwin runtime (`libSystem` or Darwin syscalls) and 16 KiB pages.
+3. Self-hosted compiler backend for the same target, still unproved until an ARM64 model exists.
+4. Port `std` off Linux system calls, or add a Darwin `os` layer.
+5. Proofs: either a new processor model or an explicit "tested, not proved" boundary.
+6. Self-host stages 2–5 on Darwin, including the AnTT image (`libantt` / dylib) without musl.
+
+## Third-party port
+
+[xymoxy/rattle](https://github.com/xymoxy/rattle) describes a self-hosted ARM64 macOS backend. This change does not copy that tree. Their public `macOS port` workflow downloads a prebuilt compiler release rather than bootstrapping from AnTT in CI, and later runs of that workflow have failed or been cancelled. Treat those claims as unverified here.

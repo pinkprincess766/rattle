@@ -1,0 +1,8 @@
+// Copyright 2026 Anthropic PBC
+// SPDX-License-Identifier: Apache-2.0
+
+//! A program that uses only `core`, so stage 0 can compile it without `std`.
+
+fn main() -> u8 {
+    42
+}

@@ -6,15 +6,26 @@
 # Each compiler runs under $RUN_UNDER, if that is set. That has to let it write only to its stage's folder,
 # and end all of its processes before it returns.
 
+# host.sh is sourced by bootstrap.sh. Scripts that source this file alone still get it.
+if ! declare -F host_jobs > /dev/null; then
+  source "$(dirname "${BASH_SOURCE[0]}")/host.sh"
+fi
+
 export LC_ALL=C PATH=$PWD/build/cargo/release:$PATH CARGO_TARGET_DIR=$PWD/build/cargo
 RUSTFLAGS=$(grep -o -- '-C[^"]*' bazel/rust.bzl | xargs)
-export RUSTFLAGS RUSTC_WRAPPER=$PWD/bootstrap/for-musl.sh
+export RUSTFLAGS
 unset CARGO_ENCODED_RUSTFLAGS
 # These would choose another antt, or other limits than the compiler's.
 unset ANTT TIME MAX_TYPE_DEPTH SEARCH_DEPTH MAX_MACRO_DEPTH
 musl=x86_64-unknown-linux-musl
 workspace=build/cargo/image
-image=build/cargo/$musl/release/image
+if is_darwin; then
+  unset RUSTC_WRAPPER
+  image=build/cargo/release/image
+else
+  export RUSTC_WRAPPER=$PWD/bootstrap/for-musl.sh
+  image=build/cargo/$musl/release/image
+fi
 
 name() {
   echo "${1##*[/:]}"
@@ -54,11 +65,23 @@ require_same_crates() {
 # Its copy of antt's lock file changes only in the allocator.
 build_antt() {
   install -D -m 644 ../antt/Cargo.lock build/cargo/antt/Cargo.lock
-  env -C ../antt cargo build --release --package antt --target $musl "$@" \
-    --config "resolver.lockfile-path='$PWD/build/cargo/antt/Cargo.lock'" \
-    --config "patch.crates-io.mimalloc.path='$PWD/bootstrap/image/for-antt'"
-  require_same_crates build/cargo/antt/Cargo.lock
-  install -D build/cargo/$musl/release/antt build/cargo/release/antt
+  if is_darwin; then
+    # Darwin has no musl target in this tree. Build antt for the host.
+    env -C ../antt cargo build --release --package antt "$@" \
+      --config "resolver.lockfile-path='$PWD/build/cargo/antt/Cargo.lock'"
+    require_same_crates build/cargo/antt/Cargo.lock
+    built=${CARGO_TARGET_DIR:-$PWD/../antt/target}/release/antt
+    mkdir -p build/cargo/release
+    if [ "$(realpath "$built")" != "$(realpath -m build/cargo/release/antt)" ]; then
+      install -D "$built" build/cargo/release/antt
+    fi
+  else
+    env -C ../antt cargo build --release --package antt --target $musl "$@" \
+      --config "resolver.lockfile-path='$PWD/build/cargo/antt/Cargo.lock'" \
+      --config "patch.crates-io.mimalloc.path='$PWD/bootstrap/image/for-antt'"
+    require_same_crates build/cargo/antt/Cargo.lock
+    install -D build/cargo/$musl/release/antt build/cargo/release/antt
+  fi
 }
 
 # Writes the three crates that are computed from other sources. Their build files do the same.
@@ -131,13 +154,12 @@ hash_logic() {
 
 # compile_with_antt OUTPUT. Each job takes up to 4 GiB.
 compile_with_antt() {
-  local crate dependency fit
+  local crate dependency
   for crate in $(crates compiler/cli/bootstrap); do
     echo "$(name "$crate") $PWD/$(root "$crate")" $(for dependency in $(dependencies "$crate"); do name "$dependency"; done)
   done > "$1.crates"
 
-  fit=$(awk '/^MemAvailable/ { print ($2 < 4.3e6 ? 1 : int($2 / 4.3e6)) }' /proc/meminfo)
-  JOBS=${JOBS:-$((fit < $(nproc) ? fit : $(nproc)))} WORK=$PWD/$1.work SKIPPED=$PWD/bootstrap/skipped UNCOMPILED=$PWD/bootstrap/uncompiled \
+  JOBS=${JOBS:-$(host_jobs)} WORK=$PWD/$1.work SKIPPED=$PWD/bootstrap/skipped UNCOMPILED=$PWD/bootstrap/uncompiled \
     reference/stage0/stage0.sh --unproved "$1.crates" "$1"
 }
 
@@ -193,7 +215,7 @@ optimize() {
   compile "$1" "$2" compiler/cli/rattle bodies
 
   for crate in $(crates compiler/cli/rattle); do
-    [ ${#jobs[@]} -lt "$(nproc)" ] || { wait "${jobs[0]}"; jobs=("${jobs[@]:1}"); }
+    [ ${#jobs[@]} -lt "$(host_nproc)" ] || { wait "${jobs[0]}"; jobs=("${jobs[@]:1}"); }
     optimize_crate "$1" "$2" "$crate" "${@:3}" &
     jobs+=($!)
   done
