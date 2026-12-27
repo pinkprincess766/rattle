@@ -18,7 +18,10 @@ concurrency:
 
 jobs:
   macos-antt:
-    runs-on: macos-15
+    # macos-15 jobs on this repository were cancelled after 15 minutes with
+    # "not acquired by Runner of type hosted". macos-26 is the current ARM64
+    # macOS image (macos-latest).
+    runs-on: macos-26
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
