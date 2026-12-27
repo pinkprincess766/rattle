@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Copyright 2026 Anthropic PBC
 # SPDX-License-Identifier: Apache-2.0
 
@@ -16,8 +16,10 @@
 
 set -euo pipefail
 
-given=${1:+$(realpath "$1")}
 cd "$(dirname "$0")"
+source bootstrap/host.sh
+require_gnu_tools
+given=${1:+$(realpath "$1")}
 source bootstrap/steps.sh
 
 rm -rf build/stage{1..5}
@@ -39,6 +41,15 @@ if [ "$given" ]; then
   link "$given" build/stage1 bootstrap
 else
   compile_with_antt build/stage1/bootstrap
+fi
+
+# Stage 1 is an x86-64 Linux executable. Later stages have to run it.
+if is_darwin; then
+  describe_file build/stage1/bootstrap
+  echo "error: stage 1 wrote an x86-64 Linux executable, which this Darwin host cannot run." >&2
+  echo "Stages 2 to 5 need a native aarch64-apple-darwin backend. See docs/arm64-macos.md." >&2
+  echo "The supported Darwin slice is bootstrap/macos.sh." >&2
+  exit 1
 fi
 
 echo "Stage 2"

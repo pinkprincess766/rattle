@@ -1,12 +1,15 @@
 # Copyright 2026 Anthropic PBC
 # SPDX-License-Identifier: Apache-2.0
 
-# Lean macOS ARM64 check of antt: build, cache/build-id tests, fixture gate, and a
-# second run that must reuse the cache. Mathlib and other large trees are left out.
+# macOS ARM64 checks: antt (build, cache/build-id, fixture gate, cache reuse) and
+# the Rattle host slice (native antt, stage 0 of a core-only program). One
+# macos-15 job, because this repository's macos-15 runners queue and a second
+# job is cancelled with runner_id 0 after about 15 minutes.
 name: macOS antt CI
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 concurrency:
@@ -15,39 +18,30 @@ concurrency:
 
 jobs:
   macos-antt:
-    runs-on: macos-15
-    timeout-minutes: 90
-    defaults:
-      run:
-        working-directory: antt
+    # macos-15 jobs on this repository were cancelled after 15 minutes with
+    # "not acquired by Runner of type hosted". macos-26 is the current ARM64
+    # macOS image (macos-latest).
+    runs-on: macos-26
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
-        with:
-          sparse-checkout: |
-            antt/crates
-            antt/kernels
-            antt/lib
-            antt/fixtures
-            antt/tools/agda2antt
-            antt/third_party
-            antt/Cargo.toml
-            antt/Cargo.lock
-            antt/rust-toolchain.toml
-            antt/rustfmt.toml
-          sparse-checkout-cone-mode: false
 
       - name: Build antt
+        working-directory: antt
         run: cargo build -p antt -p antt-core
 
       - name: Cache and build-id tests
+        working-directory: antt
         run: |
           cargo test -p antt-elab --lib -- build_id
           cargo test -p antt-elab --lib -- the_build_stamp_names_sources_and_executable
 
       - name: Fixture gate
+        working-directory: antt
         run: cargo test -p antt --test fixture_gate
 
       - name: Second check uses the cache
+        working-directory: antt
         run: |
           set -euo pipefail
           bin="$PWD/target/debug/antt"
@@ -78,3 +72,46 @@ jobs:
           echo "second run used the cache"
           cat second.out
           cat second.err
+
+      - name: Host facts
+        run: |
+          set -euo pipefail
+          uname -a
+          sw_vers
+          sysctl -n hw.ncpu hw.memsize machdep.cpu.brand_string
+
+      - name: GNU tools and Bash 4.4+
+        run: |
+          set -euo pipefail
+          brew install bash coreutils findutils gnu-sed gawk grep
+          echo "/opt/homebrew/opt/bash/bin" >> "$GITHUB_PATH"
+          echo "/opt/homebrew/opt/coreutils/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "/opt/homebrew/opt/findutils/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "/opt/homebrew/opt/gnu-sed/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "/opt/homebrew/opt/gawk/libexec/gnubin" >> "$GITHUB_PATH"
+          echo "/opt/homebrew/opt/grep/libexec/gnubin" >> "$GITHUB_PATH"
+
+      - name: Host helpers
+        working-directory: rattle
+        run: |
+          set -euo pipefail
+          bash --version | head -n 1
+          source bootstrap/host.sh
+          require_gnu_tools
+          echo "os=$(host_os) arch=$(host_arch) nproc=$(host_nproc) mem_kib=$(host_mem_available_kib) jobs=$(host_jobs)"
+          test "$(host_os)" = Darwin
+          test "$(host_arch)" = arm64
+
+      - name: Build antt for stage 0
+        working-directory: antt
+        run: |
+          set -euo pipefail
+          cargo build --release -p antt
+          file target/release/antt
+          target/release/antt --help > /dev/null
+
+      - name: Stage 0 of a core-only program
+        working-directory: rattle
+        run: |
+          set -euo pipefail
+          JOBS=1 JOB_MEMORY=4 ANTT="$PWD/../antt/target/release/antt" bootstrap/macos-stage0.sh

@@ -1,0 +1,39 @@
+# Copyright 2026 Anthropic PBC
+# SPDX-License-Identifier: Apache-2.0
+
+# Native ARM64 macOS slice of Rattle: host antt, GNU tools, mounts, and stage 0 of a
+# core-only program. The bytes stage 0 writes are still x86-64 Linux ELF.
+name: macOS rattle CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: macos-rattle-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# The macos-15 slice runs in macos-antt-ci.yml, after the existing antt checks.
+# A second macos-15 job on this repository is cancelled with runner_id 0.
+
+jobs:
+  linux-host:
+    name: Linux host helpers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: rattle
+    steps:
+      - uses: actions/checkout@v5
+      - name: Host helpers and script syntax
+        run: |
+          set -euo pipefail
+          bash --version | head -n 1
+          source bootstrap/host.sh
+          require_gnu_tools
+          echo "os=$(host_os) arch=$(host_arch) nproc=$(host_nproc) mem_kib=$(host_mem_available_kib) jobs=$(host_jobs)"
+          bash -n bootstrap.sh bootstrap/host.sh bootstrap/macos.sh bootstrap/macos-stage0.sh \
+            bootstrap/steps.sh bootstrap/modules.sh bootstrap/assemble.sh \
+            bootstrap/mounts/generate.sh reference/stage0/stage0.sh reference/mounts/generate.sh
