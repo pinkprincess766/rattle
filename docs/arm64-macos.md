@@ -2,7 +2,7 @@
 
 This note is for the `pinkprincess766/rattle` fork. Upstream still targets x86-64 Linux with no glibc. The supported native slice on Apple Silicon is host tooling plus AnTT stage 0. A self-hosted `rattle` binary that emits Mach-O is not in this slice.
 
-CI numbers below are filled only from GitHub Actions logs. Empty cells mean that run has not finished.
+CI numbers below are from GitHub Actions logs on commit `3df66f930`.
 
 ## What works
 
@@ -56,13 +56,54 @@ brew install bash coreutils findutils gnu-sed gawk grep
 
 ## CI results
 
-Filled from workflow `macOS rattle CI` after the run completes.
+Source: workflow `macOS rattle CI`, pull-request run [52146497187](https://github.com/pinkprincess766/rattle/actions/runs/52146497187), job [macos-15](https://github.com/pinkprincess766/rattle/actions/runs/52146497187/job/161247264411), commit `3df66f930`. A second macos-15 run on the same commit (push event [52146484719](https://github.com/pinkprincess766/rattle/actions/runs/52146484719)) produced the same `core_exit` SHA-256.
 
-| Job | Runner | Result | Notes |
+| Job | Runner | Result | Measured |
 |---|---|---|---|
-| Linux host helpers | ubuntu-24.04 | pending | |
-| macOS ARM64 rattle slice | macos-15 | pending | |
-| macOS ARM64 rattle slice | macos-14 | pending | |
+| Linux host helpers | ubuntu-24.04 | success | Bash 5.2.21; `os=Linux arch=x86_64 nproc=4 mem_kib=15297128 jobs=3`; script `bash -n` passed. Job 17:39:36–17:39:50 UTC. |
+| macOS ARM64 rattle slice | macos-15 (`macos-15-arm64`) | success | See the host and stage 0 numbers below. Job 17:49:39–18:42:46 UTC. |
+| macOS ARM64 rattle slice | macos-14 | cancelled | Cancelled immediately with `runner_id` 0 and no steps. Same as PR #1. The workflow now requires macos-15 only. |
+
+### macos-15 host
+
+From the job log:
+
+- `Darwin Kernel Version 24.6.0`, `RELEASE_ARM64_VMAPPLE`, `arm64`
+- macOS 15.8.3 (`24H241`)
+- `hw.ncpu` = 3
+- `hw.memsize` = 7516192768
+- `Apple M1 (Virtual)`
+- After Homebrew: `GNU bash, version 5.3.20(1)-release (aarch64-apple-darwin24.6.0)`
+- `os=Darwin arch=arm64 nproc=3 mem_kib=3392576 jobs=1`
+
+### Native `antt`
+
+- `cargo build --release -p antt` finished in 22m 20s (`Finished release profile [optimized] target(s) in 22m 20s`)
+- `file`: `Mach-O 64-bit executable arm64`
+- `antt --help` exited 0
+
+### Stage 0 of `core` + `core_exit`
+
+`JOBS=1 JOB_MEMORY=4`. Native `antt` ran the reference front end and the x86-64 bootstrap backend.
+
+| Measurement | Value |
+|---|---|
+| `stage0_seconds` | 1726 (PR run); 1609 (push run) |
+| syntax batches | 61 |
+| MIR batches | 543 |
+| survey | 490 items, then 1 |
+| uncompiled functions | 0 |
+| code pieces | 13 |
+| output | `rattle/build/macos-stage0/core_exit` |
+| `file` | `ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, stripped` |
+| `stage0_bytes` | 106496 |
+| SHA-256 | `11a5c92597991da41d79c050b7b521874bfd3d8ccb81ef6be6f7b467e9c1374e` |
+| ELF magic / `e_machine` | `7f454c46` / `3e00` |
+| native run on Darwin | `native_run=refused` |
+
+The skipped-item notes in the log are the reference front end's usual refusals inside `core`. Stage 0 still linked the program.
+
+`macOS antt CI` on this commit was cancelled after about 15 minutes with `runner_id` 0, while the macos-15 rattle job was queued or running. That workflow is unchanged; a later push re-runs it.
 
 ## Roadmap
 
