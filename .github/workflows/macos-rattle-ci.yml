@@ -13,6 +13,9 @@ concurrency:
   group: macos-rattle-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# The macos-15 slice runs in macos-antt-ci.yml, after the existing antt checks.
+# A second macos-15 job on this repository is cancelled with runner_id 0.
+
 jobs:
   linux-host:
     name: Linux host helpers
@@ -33,56 +36,3 @@ jobs:
           bash -n bootstrap.sh bootstrap/host.sh bootstrap/macos.sh bootstrap/macos-stage0.sh \
             bootstrap/steps.sh bootstrap/modules.sh bootstrap/assemble.sh \
             bootstrap/mounts/generate.sh reference/stage0/stage0.sh reference/mounts/generate.sh
-
-  macos-rattle:
-    name: macOS ARM64 rattle slice
-    # macos-14 never received a runner on this repository (job cancelled with
-    # runner_id 0). PR #1 saw the same. The required ARM64 job is macos-15.
-    runs-on: macos-15
-    timeout-minutes: 180
-    steps:
-      - uses: actions/checkout@v5
-
-      - name: Host facts
-        run: |
-          set -euo pipefail
-          uname -a
-          sw_vers
-          sysctl -n hw.ncpu hw.memsize machdep.cpu.brand_string
-          echo "runner_os=macos-15"
-
-      - name: GNU tools and Bash 4.4+
-        run: |
-          set -euo pipefail
-          brew install bash coreutils findutils gnu-sed gawk grep
-          echo "/opt/homebrew/opt/bash/bin" >> "$GITHUB_PATH"
-          echo "/opt/homebrew/opt/coreutils/libexec/gnubin" >> "$GITHUB_PATH"
-          echo "/opt/homebrew/opt/findutils/libexec/gnubin" >> "$GITHUB_PATH"
-          echo "/opt/homebrew/opt/gnu-sed/libexec/gnubin" >> "$GITHUB_PATH"
-          echo "/opt/homebrew/opt/gawk/libexec/gnubin" >> "$GITHUB_PATH"
-          echo "/opt/homebrew/opt/grep/libexec/gnubin" >> "$GITHUB_PATH"
-
-      - name: Host helpers
-        working-directory: rattle
-        run: |
-          set -euo pipefail
-          bash --version | head -n 1
-          source bootstrap/host.sh
-          require_gnu_tools
-          echo "os=$(host_os) arch=$(host_arch) nproc=$(host_nproc) mem_kib=$(host_mem_available_kib) jobs=$(host_jobs)"
-          test "$(host_os)" = Darwin
-          test "$(host_arch)" = arm64
-
-      - name: Build antt
-        working-directory: antt
-        run: |
-          set -euo pipefail
-          cargo build --release -p antt
-          file target/release/antt
-          target/release/antt --help > /dev/null
-
-      - name: Stage 0 of a core-only program
-        working-directory: rattle
-        run: |
-          set -euo pipefail
-          JOBS=1 JOB_MEMORY=4 ANTT="$PWD/../antt/target/release/antt" bootstrap/macos-stage0.sh

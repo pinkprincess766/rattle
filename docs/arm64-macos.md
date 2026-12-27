@@ -103,7 +103,7 @@ From the job log:
 
 The skipped-item notes in the log are the reference front end's usual refusals inside `core`. Stage 0 still linked the program.
 
-`macOS antt CI` on this commit was cancelled after about 15 minutes with `runner_id` 0, while the macos-15 rattle job was queued or running. That workflow is unchanged; a later push re-runs it.
+Commit `b0b379615` queued four macos-15 jobs (push and pull request, both workflows). All four were cancelled after about 15 minutes with `runner_id` 0 and no steps. The rattle slice now runs in the same macos-15 job as `macOS antt CI`, so one runner does both.
 
 ## Roadmap
 
