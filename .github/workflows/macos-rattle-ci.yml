@@ -7,6 +7,7 @@ name: macOS rattle CI
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 concurrency:

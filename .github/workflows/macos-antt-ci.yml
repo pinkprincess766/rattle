@@ -9,6 +9,7 @@ name: macOS antt CI
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 concurrency:
