@@ -1,0 +1,1569 @@
+Extracting Bazel installation...
+Starting local Bazel server (9.3.1) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 1 packages loaded
+Loading: 1 packages loaded
+    currently loading: examples/zlib/benchmark/drivers/rattle
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (6 packages loaded, 6 targets configured)
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (6 packages loaded, 6 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (57 packages loaded, 1846 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (70 packages loaded, 4718 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (122 packages loaded, 4718 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (166 packages loaded, 7236 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (183 packages loaded, 8091 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (183 packages loaded, 8091 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (183 packages loaded, 8091 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (183 packages loaded, 8091 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (187 packages loaded, 8230 targets configured)
+
+INFO: Analyzed target //examples/zlib/benchmark/drivers/rattle:driver (187 packages loaded, 8392 targets configured).
+[1 / 1] no actions running
+[5 / 131] Action bazel/compiler_logic.hashes; 0s linux-sandbox ... (3 actions, 1 running)
+[8 / 131] Running the bodies step of //library/core:core; 0s linux-sandbox ... (3 actions, 2 running)
+[10 / 131] Running the interface step of //library/core:core; 2s linux-sandbox ... (2 actions running)
+[11 / 131] Checking the logic of //bazel:checked_logic; 1s linux-sandbox ... (4 actions, 1 running)
+[11 / 131] Checking the logic of //bazel:checked_logic; 11s linux-sandbox ... (4 actions, 1 running)
+[11 / 131] Checking the logic of //bazel:checked_logic; 25s linux-sandbox ... (4 actions, 3 running)
+[22 / 131] Checking the logic of //bazel:checked_linux_logic; 0s linux-sandbox ... (4 actions, 3 running)
+[23 / 131] Checking the logic of //bazel:checked_linux_logic; 2s linux-sandbox ... (4 actions, 2 running)
+[38 / 131] Checking the logic of //bazel:checked_linux_logic; 3s linux-sandbox ... (4 actions, 2 running)
+[48 / 131] Checking the logic of //bazel:checked_linux_logic; 5s linux-sandbox ... (4 actions, 3 running)
+[49 / 131] Checking the logic of //bazel:checked_linux_logic; 7s linux-sandbox ... (3 actions, 2 running)
+[50 / 131] Checking the contracts of //library/core:core; 10s linux-sandbox ... (2 actions, 1 running)
+[50 / 131] Checking the contracts of //library/core:core; 21s linux-sandbox ... (2 actions, 1 running)
+[50 / 131] Checking the contracts of //library/core:core; 51s linux-sandbox ... (2 actions, 1 running)
+[50 / 131] Checking the contracts of //library/core:core; 75s linux-sandbox ... (2 actions running)
+[51 / 131] Checking the theorem of //library/core:core.tests; 1s linux-sandbox ... (4 actions, 3 running)
+[54 / 131] Checking the contracts of //library/global:global; 1s linux-sandbox ... (3 actions, 2 running)
+[55 / 131] Checking the contracts of //library/os:os; 1s linux-sandbox ... (4 actions, 3 running)
+[56 / 131] Checking the contracts of //library/os:os; 2s linux-sandbox ... (4 actions, 3 running)
+[58 / 131] Checking the contracts of //library/alloc:alloc; 1s linux-sandbox ... (4 actions, 3 running)
+[59 / 131] Checking the contracts of //library/alloc:alloc; 3s linux-sandbox ... (4 actions, 2 running)
+[60 / 131] Checking the contracts of //library/alloc:alloc; 4s linux-sandbox ... (4 actions, 3 running)
+[61 / 131] Checking the contracts of //library/alloc:alloc; 10s linux-sandbox ... (4 actions, 2 running)
+[62 / 131] Checking the contracts of //library/alloc:alloc; 12s linux-sandbox ... (4 actions, 2 running)
+[63 / 131] Checking the contracts of //library/alloc:alloc; 13s linux-sandbox ... (4 actions, 3 running)
+[65 / 131] Checking the contracts of //library/alloc:alloc; 14s linux-sandbox ... (4 actions, 3 running)
+[66 / 131] Checking the contracts of //library/alloc:alloc; 15s linux-sandbox ... (3 actions, 2 running)
+[67 / 131] Checking the contracts of //library/heap:heap; 2s linux-sandbox ... (3 actions, 1 running)
+[68 / 131] Checking the theorem of //library/alloc:alloc; 1s linux-sandbox ... (4 actions, 2 running)
+[68 / 131] Checking the theorem of //library/alloc:alloc; 11s linux-sandbox ... (4 actions, 2 running)
+[69 / 131] Checking the theorem of //library/alloc:alloc; 28s linux-sandbox ... (4 actions, 1 running)
+[70 / 131] Checking the typing of //library/heap:heap; 1s linux-sandbox ... (4 actions, 1 running)
+[71 / 131] Checking the typing of //library/alloc:alloc; 1s linux-sandbox ... (4 actions, 2 running)
+[72 / 131] Checking the contracts of //library/std:std; 2s linux-sandbox ... (3 actions, 1 running)
+[72 / 131] Checking the contracts of //library/std:std; 13s linux-sandbox ... (3 actions, 1 running)
+[72 / 131] Checking the contracts of //library/std:std; 43s linux-sandbox ... (3 actions, 1 running)
+[72 / 131] Checking the contracts of //library/std:std; 56s linux-sandbox ... (3 actions, 2 running)
+[73 / 131] Checking the theorem of //library/core:core; 1s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 11s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 41s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 101s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 161s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 221s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 282s linux-sandbox ... (4 actions, 1 running)
+[73 / 131] Checking the theorem of //library/core:core; 320s linux-sandbox ... (4 actions, 2 running)
+[73 / 131] Checking the theorem of //library/core:core; 321s linux-sandbox ... (4 actions, 3 running)
+[75 / 131] Checking the theorem of //library/std:std; 1s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 12s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 42s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 102s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 162s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 222s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 282s linux-sandbox ... (4 actions, 1 running)
+[75 / 131] Checking the theorem of //library/std:std; 305s linux-sandbox ... (4 actions, 3 running)
+[76 / 131] Checking the theorem of //library/std:std; 307s linux-sandbox ... (3 actions running)
+[78 / 131] Checking the typing of //library/core:core; 3s linux-sandbox ... (3 actions, 1 running)
+[78 / 131] Checking the typing of //library/core:core; 4s linux-sandbox ... (4 actions, 3 running)
+[79 / 131] Checking the typing of //library/core:core; 6s linux-sandbox ... (4 actions, 2 running)
+[79 / 131] Checking the typing of //library/core:core; 8s linux-sandbox ... (4 actions, 2 running)
+[79 / 131] Checking the typing of //library/core:core; 17s linux-sandbox ... (4 actions, 2 running)
+[79 / 131] Checking the typing of //library/core:core; 26s linux-sandbox ... (4 actions, 3 running)
+[82 / 131] Checking the typing of //library/std:std; 24s linux-sandbox ... (4 actions, 3 running)
+[83 / 131] Checking the typing of //library/std:std; 25s linux-sandbox ... (4 actions, 2 running)
+[83 / 131] Checking the typing of //library/std:std; 26s linux-sandbox ... (4 actions, 3 running)
+[85 / 131] Checking the theorem of //examples/zlib/format:format; 4s linux-sandbox ... (4 actions, 3 running)
+[86 / 131] Checking the theorem of //examples/zlib/format:format; 7s linux-sandbox ... (4 actions, 2 running)
+[86 / 131] Checking the theorem of //examples/zlib/format:format; 8s linux-sandbox ... (4 actions, 2 running)
+[87 / 131] Checking the theorem of //third_party/adler2/checksum:checksum; 6s linux-sandbox ... (4 actions, 3 running)
+[88 / 131] Checking the theorem of //third_party/adler2/checksum:checksum; 7s linux-sandbox ... (4 actions, 3 running)
+[88 / 131] Checking the theorem of //third_party/adler2/checksum:checksum; 8s linux-sandbox ... (4 actions running)
+[90 / 131] Checking the theorem of //examples/zlib/lemmas:lemmas; 4s linux-sandbox ... (4 actions running)
+[91 / 131] Checking the theorem of //examples/zlib/lemmas:lemmas; 5s linux-sandbox ... (3 actions running)
+[92 / 131] Checking the theorem of //examples/zlib/lemmas:lemmas; 6s linux-sandbox ... (4 actions, 3 running)
+[92 / 131] Checking the theorem of //examples/zlib/lemmas:lemmas; 8s linux-sandbox ... (4 actions running)
+[95 / 131] Checking the theorem of //examples/zlib/bytes:bytes; 5s linux-sandbox ... (4 actions, 3 running)
+[98 / 131] Checking the theorem of //examples/zlib/common:common; 1s linux-sandbox ... (4 actions running)
+[99 / 131] Checking the theorem of //examples/zlib/common:common; 4s linux-sandbox ... (3 actions running)
+[100 / 131] Checking the theorem of //examples/zlib/common:common; 5s linux-sandbox ... (4 actions, 3 running)
+[101 / 131] Checking the theorem of //examples/zlib/common:common; 9s linux-sandbox ... (4 actions, 2 running)
+[104 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 0s linux-sandbox ... (4 actions, 3 running)
+[105 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 1s linux-sandbox ... (4 actions running)
+[107 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 2s linux-sandbox ... (3 actions running)
+[108 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 6s linux-sandbox ... (3 actions, 2 running)
+[108 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 7s linux-sandbox ... (4 actions, 3 running)
+[108 / 131] Checking the theorem of //third_party/lean-zip/lean_optimal:lean_optimal; 9s linux-sandbox ... (4 actions running)
+[109 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 10s linux-sandbox ... (4 actions running)
+[110 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 11s linux-sandbox ... (4 actions running)
+[111 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 12s linux-sandbox ... (4 actions, 3 running)
+[112 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 13s linux-sandbox ... (4 actions, 3 running)
+[113 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 18s linux-sandbox ... (4 actions, 2 running)
+[113 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 20s linux-sandbox ... (4 actions, 2 running)
+[115 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 21s linux-sandbox ... (4 actions, 3 running)
+[116 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 22s linux-sandbox ... (4 actions, 3 running)
+[117 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 23s linux-sandbox ... (4 actions, 3 running)
+[118 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 26s linux-sandbox ... (4 actions, 2 running)
+[118 / 131] Checking the theorem of //third_party/lean-zip/lean_blocks:lean_blocks; 27s linux-sandbox ... (4 actions, 3 running)
+[120 / 131] Checking the theorem of //third_party/lean-zip/lean_deflate:lean_deflate; 7s linux-sandbox ... (4 actions, 2 running)
+[120 / 131] Checking the theorem of //third_party/lean-zip/lean_deflate:lean_deflate; 8s linux-sandbox ... (4 actions, 2 running)
+[122 / 131] Checking the theorem of //third_party/lean-zip/lean_deflate:lean_deflate; 9s linux-sandbox ... (4 actions, 3 running)
+[123 / 131] Checking the theorem of //third_party/lean-zip/lean_deflate:lean_deflate; 11s linux-sandbox ... (3 actions, 2 running)
+[124 / 131] Checking the theorem of //examples/zlib/benchmark/drivers/rattle:driver; 3s linux-sandbox ... (3 actions running)
+[126 / 131] Checking the theorem of //examples/zlib/zip:zip; 2s linux-sandbox
+[127 / 131] [Prepa] Checking the typing of //examples/zlib/zip:zip
+[128 / 131] [Prepa] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver
+[128 / 131] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver; 1s linux-sandbox
+INFO: From Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver:
+note: `checksum::block` needs AVX-512, so without `--processor` its body runs and not its machine code
+[129 / 131] [Prepa] RattlePublish examples/zlib/benchmark/drivers/rattle/driver
+INFO: Found 1 target...
+Target //examples/zlib/benchmark/drivers/rattle:driver up-to-date:
+  ../../../bazel-bin/examples/zlib/benchmark/drivers/rattle/driver
+INFO: Elapsed time: 968.151s, Critical Path: 865.24s
+INFO: 131 processes: 5 internal, 126 linux-sandbox.
+INFO: Build completed successfully, 131 total actions
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --define has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (0 packages loaded, 0 targets configured)
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (0 packages loaded, 0 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (71 packages loaded, 2965 targets configured)
+
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (105 packages loaded, 6588 targets configured)
+
+INFO: Analyzed target //examples/zlib/benchmark/drivers/rattle:driver (105 packages loaded, 6591 targets configured).
+[94 / 119] Checking the theorem of //examples/zlib/inflate:inflate.tests; 0s linux-sandbox ... (4 actions, 3 running)
+[96 / 119] Checking the contracts of //examples/zlib/inflate:inflate; 1s linux-sandbox ... (2 actions running)
+[97 / 119] Checking the contracts of //examples/zlib/inflate:inflate; 3s linux-sandbox ... (2 actions, 1 running)
+[99 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 1s linux-sandbox ... (3 actions running)
+[100 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 3s linux-sandbox ... (3 actions, 2 running)
+[100 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 5s linux-sandbox ... (4 actions, 3 running)
+[101 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 8s linux-sandbox ... (4 actions, 2 running)
+[101 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 9s linux-sandbox ... (4 actions, 2 running)
+[101 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 20s linux-sandbox ... (4 actions, 2 running)
+[101 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 35s linux-sandbox ... (4 actions, 3 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 37s linux-sandbox ... (4 actions, 3 running)
+[105 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 38s linux-sandbox ... (4 actions, 3 running)
+[105 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 41s linux-sandbox ... (4 actions running)
+[107 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 6s linux-sandbox ... (4 actions, 3 running)
+[108 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 7s linux-sandbox ... (4 actions, 2 running)
+[108 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 9s linux-sandbox ... (4 actions, 3 running)
+[110 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 10s linux-sandbox ... (4 actions, 3 running)
+[111 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 12s linux-sandbox ... (3 actions, 2 running)
+[111 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 17s linux-sandbox ... (3 actions running)
+[112 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 19s linux-sandbox ... (2 actions running)
+[113 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 28s linux-sandbox ... (2 actions, 1 running)
+[113 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 30s linux-sandbox ... (2 actions running)
+[114 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 33s linux-sandbox
+[114 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 44s linux-sandbox
+[115 / 119] [Prepa] Checking the typing of //examples/zlib/deflate:deflate
+[116 / 119] [Prepa] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver
+[116 / 119] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver; 1s linux-sandbox
+INFO: From Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver:
+note: `blocks::wide::put_wide` needs AVX-512, so without `--processor` its body runs and not its machine code
+note: `deflate::wide_plan::choose` needs AVX-512, so without `--processor` its body runs and not its machine code
+note: `deflate::wide_plan::measure` needs AVX-512, so without `--processor` its body runs and not its machine code
+note: `deflate::passes::hash_pass` needs AVX-512, so without `--processor` its body runs and not its machine code
+note: `deflate::passes::next_pass` needs AVX-512, so without `--processor` its body runs and not its machine code
+note: `checksum::block` needs AVX-512, so without `--processor` its body runs and not its machine code
+[117 / 119] [Prepa] RattlePublish examples/zlib/benchmark/drivers/rattle/driver
+INFO: Found 1 target...
+Target //examples/zlib/benchmark/drivers/rattle:driver up-to-date:
+  ../../../bazel-bin/examples/zlib/benchmark/drivers/rattle/driver
+INFO: Elapsed time: 116.730s, Critical Path: 80.90s
+INFO: 38 processes: 81 action cache hit, 3 internal, 35 linux-sandbox.
+INFO: Build completed successfully, 38 total actions
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+WARNING: Build option --define has changed, discarding analysis cache (this can be expensive, see https://bazel.build/advanced/performance/iteration-speed).
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (0 packages loaded, 0 targets configured)
+Analyzing: target //examples/zlib/benchmark/drivers/rattle:driver (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //examples/zlib/benchmark/drivers/rattle:driver (1 packages loaded, 1401 targets configured).
+[46 / 119] Running the bodies step of //examples/zlib/zip:zip; 0s linux-sandbox ... (2 actions, 1 running)
+[98 / 119] Checking the theorem of //third_party/adler2/checksum:checksum; 0s linux-sandbox ... (4 actions running)
+[99 / 119] Checking the theorem of //third_party/adler2/checksum:checksum; 2s linux-sandbox ... (4 actions, 3 running)
+[100 / 119] Checking the theorem of //third_party/adler2/checksum:checksum; 3s linux-sandbox ... (4 actions, 2 running)
+[100 / 119] Checking the theorem of //third_party/adler2/checksum:checksum; 9s linux-sandbox ... (4 actions, 3 running)
+[102 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 9s linux-sandbox ... (4 actions, 3 running)
+[103 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 16s linux-sandbox ... (4 actions, 2 running)
+[103 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 18s linux-sandbox ... (4 actions, 3 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 20s linux-sandbox ... (4 actions, 2 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 22s linux-sandbox ... (4 actions, 2 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 31s linux-sandbox ... (4 actions, 2 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 61s linux-sandbox ... (4 actions, 2 running)
+[104 / 119] Checking the theorem of //examples/zlib/blocks:blocks; 65s linux-sandbox ... (4 actions, 3 running)
+[106 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 58s linux-sandbox ... (4 actions, 2 running)
+[106 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 64s linux-sandbox ... (4 actions, 3 running)
+[107 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 66s linux-sandbox ... (4 actions, 3 running)
+[108 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 68s linux-sandbox ... (4 actions, 2 running)
+[108 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 69s linux-sandbox ... (4 actions, 2 running)
+[110 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 70s linux-sandbox ... (4 actions, 3 running)
+[111 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 72s linux-sandbox ... (3 actions, 2 running)
+[111 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 74s linux-sandbox ... (3 actions running)
+[114 / 119] Checking the theorem of //examples/zlib/deflate:deflate; 75s linux-sandbox
+[115 / 119] [Prepa] Checking the typing of //examples/zlib/deflate:deflate
+[116 / 119] [Prepa] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver
+[116 / 119] Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver; 1s linux-sandbox
+INFO: From Checking the verdict of //examples/zlib/benchmark/drivers/rattle:driver:
+note: this verdict is for `--processor x86-64-v4+vbmi2+vnni+vpopcntdq`, which needs VBMI too, and says nothing of others
+[117 / 119] [Prepa] RattlePublish examples/zlib/benchmark/drivers/rattle/driver
+INFO: Found 1 target...
+Target //examples/zlib/benchmark/drivers/rattle:driver up-to-date:
+  ../../../bazel-bin/examples/zlib/benchmark/drivers/rattle/driver
+INFO: Elapsed time: 99.398s, Critical Path: 94.53s
+INFO: 28 processes: 91 action cache hit, 2 internal, 26 linux-sandbox.
+INFO: Build completed successfully, 28 total actions
+12:51:25 unpack.sh
+configure: WARNING: No asciidoc package found, cannot build man pages
+configure: WARNING: No xmlto package found, cannot build man pages
+12:54:42 corpus.js
+12:54:52 build.sh
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/isa-l-gcc
+[  1%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx.asm.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_sse.asm.o
+[  3%] Building C object CMakeFiles/isal.dir/erasure_code/ec_highlevel_func.c.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_sse.asm.o
+[  3%] Building C object CMakeFiles/isal.dir/erasure_code/ec_base.c.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx2_gfni.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_sse.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_sse.asm.o
+[  7%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_sse.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2.asm.o
+[ 11%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx2.asm.o
+[ 12%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_sse.asm.o
+[ 16%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_sse.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_sse.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2.asm.o
+[ 22%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2_gfni.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/ec_multibinary.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2_gfni.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2_gfni.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2_gfni.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512.asm.o
+[ 29%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512.asm.o
+[ 29%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512_gfni.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2_gfni.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512.asm.o
+[ 31%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512_gfni.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512_gfni.asm.o
+[ 43%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512_gfni.asm.o
+[ 44%] Building C object CMakeFiles/isal.dir/raid/raid_base.c.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512_gfni.asm.o
+[ 45%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_check_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_check_sse.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx512.asm.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2_gfni.asm.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512_gfni.asm.o
+[ 51%] Building ASM_NASM object CMakeFiles/isal.dir/raid/raid_multibinary.asm.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc_base.c.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc64_base.c.o
+[ 52%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_01.asm.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_const.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_by16_10.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4.asm.o
+[ 55%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_avx2.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4_02.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_01.asm.o
+[ 57%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_avx2.asm.o
+[ 57%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_by16_10.asm.o
+[ 58%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_01.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by8_02.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_avx2.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by16_10.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_multibinary.asm.o
+[ 61%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by8.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_avx2.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by16_10.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by8.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_avx2.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by16_10.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by8.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_avx2.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by8.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by16_10.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_avx2.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by16_10.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by8.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_avx2.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by16_10.asm.o
+[ 70%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by8.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by8.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_avx2.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_avx2.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by16_10.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by16_10.asm.o
+[ 74%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_avx2.asm.o
+[ 74%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by8.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by16_10.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by8.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_avx2.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by16_10.asm.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip.c.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip_base.c.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/hufftables_c.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_base.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/flatten_ll.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/adler32_base.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/encode_df.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_body.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/huff_codes.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/igzip_inflate.c.o
+[ 83%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_body.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_finish.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_body_h1_gr_bt.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_finish.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/rfc1951_lookup.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_sse.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_avx2_4.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_multibinary.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_01.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_04.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_01.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_04.asm.o
+[ 90%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_inflate_multibinary.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_04.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_06.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/proc_heap.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_deflate_hash.asm.o
+[ 93%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_06.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_04.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_04.asm.o
+[ 95%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_06.asm.o
+[ 95%] Building C object CMakeFiles/isal.dir/mem/mem_zero_detect_base.c.o
+[ 96%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx512.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx2.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx.asm.o
+[ 98%] Building C object CMakeFiles/isal.dir/misc/version.c.o
+[ 98%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_multibinary.asm.o
+[ 99%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_sse.asm.o
+[100%] Linking C static library libisal.a
+[100%] Built target isal
+-- Configuring done (3.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/libdeflate-gcc
+[  8%] Building C object CMakeFiles/libdeflate_static.dir/lib/utils.c.o
+[ 16%] Building C object CMakeFiles/libdeflate_static.dir/lib/adler32.c.o
+[ 25%] Building C object CMakeFiles/libdeflate_static.dir/lib/x86/cpu_features.c.o
+[ 33%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_compress.c.o
+[ 50%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_decompress.c.o
+[ 50%] Building C object CMakeFiles/libdeflate_static.dir/lib/arm/cpu_features.c.o
+[ 58%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_compress.c.o
+[ 66%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_decompress.c.o
+[ 75%] Building C object CMakeFiles/libdeflate_static.dir/lib/crc32.c.o
+[ 83%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_compress.c.o
+[ 91%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_decompress.c.o
+[100%] Linking C static library libdeflate.a
+[100%] Built target libdeflate_static
+-- Configuring done (2.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-gcc
+[  6%] Building C object CMakeFiles/zlibstatic.dir/compress.c.o
+[ 12%] Building C object CMakeFiles/zlibstatic.dir/gzlib.c.o
+[ 18%] Building C object CMakeFiles/zlibstatic.dir/adler32.c.o
+[ 25%] Building C object CMakeFiles/zlibstatic.dir/crc32.c.o
+[ 31%] Building C object CMakeFiles/zlibstatic.dir/gzclose.c.o
+[ 37%] Building C object CMakeFiles/zlibstatic.dir/gzread.c.o
+[ 43%] Building C object CMakeFiles/zlibstatic.dir/deflate.c.o
+[ 50%] Building C object CMakeFiles/zlibstatic.dir/gzwrite.c.o
+[ 56%] Building C object CMakeFiles/zlibstatic.dir/inflate.c.o
+[ 62%] Building C object CMakeFiles/zlibstatic.dir/inftrees.c.o
+[ 68%] Building C object CMakeFiles/zlibstatic.dir/infback.c.o
+[ 75%] Building C object CMakeFiles/zlibstatic.dir/inffast.c.o
+[ 81%] Building C object CMakeFiles/zlibstatic.dir/trees.c.o
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/uncompr.c.o
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/zutil.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlibstatic
+-- Configuring done (8.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-gcc
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 14%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[ 18%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 60%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[ 96%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+-- Configuring done (7.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-gcc-no-lto
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[  8%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 14%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 18%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 60%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[ 96%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/isa-l-clang
+[  0%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx2_gfni.asm.o
+[  1%] Building C object CMakeFiles/isal.dir/erasure_code/ec_highlevel_func.c.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_sse.asm.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx.asm.o
+[  4%] Building C object CMakeFiles/isal.dir/erasure_code/ec_base.c.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_sse.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_sse.asm.o
+[  7%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_sse.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_sse.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2.asm.o
+[ 11%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2.asm.o
+[ 12%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_sse.asm.o
+[ 16%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_sse.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_sse.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2.asm.o
+[ 22%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/ec_multibinary.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx2.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2_gfni.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2_gfni.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2_gfni.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512.asm.o
+[ 29%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512.asm.o
+[ 31%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2_gfni.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512_gfni.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512_gfni.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512_gfni.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512_gfni.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512_gfni.asm.o
+[ 43%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512_gfni.asm.o
+[ 44%] Building C object CMakeFiles/isal.dir/raid/raid_base.c.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_sse.asm.o
+[ 45%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_check_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_check_sse.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2_gfni.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx512.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx.asm.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/raid/raid_multibinary.asm.o
+[ 51%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512.asm.o
+[ 51%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512_gfni.asm.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc_base.c.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc64_base.c.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_avx2.asm.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_01.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_const.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4.asm.o
+[ 55%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4_02.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_by16_10.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_01.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_by16_10.asm.o
+[ 57%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_avx2.asm.o
+[ 58%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_01.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by8_02.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by8.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by16_10.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_multibinary.asm.o
+[ 61%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_avx2.asm.o
+[ 61%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_avx2.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_avx2.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by16_10.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by8.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by16_10.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by8.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by16_10.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_avx2.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by8.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_avx2.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by16_10.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by8.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_avx2.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by16_10.asm.o
+[ 70%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by8.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_avx2.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by16_10.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_avx2.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by8.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by16_10.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by8.asm.o
+[ 74%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by16_10.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_avx2.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_avx2.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by8.asm.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip.c.o
+[ 77%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by16_10.asm.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/hufftables_c.c.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/igzip_base.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_base.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/adler32_base.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/flatten_ll.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/encode_df.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_body.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/huff_codes.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/igzip_inflate.c.o
+[ 83%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_body.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_finish.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_body_h1_gr_bt.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_finish.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/rfc1951_lookup.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_sse.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_avx2_4.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_multibinary.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_01.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_04.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_04.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_01.asm.o
+[ 90%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_inflate_multibinary.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_04.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_06.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/proc_heap.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_deflate_hash.asm.o
+[ 93%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_06.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_04.asm.o
+[ 95%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_06.asm.o
+[ 95%] Building C object CMakeFiles/isal.dir/mem/mem_zero_detect_base.c.o
+[ 95%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_04.asm.o
+[ 96%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx512.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx2.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_multibinary.asm.o
+[ 98%] Building C object CMakeFiles/isal.dir/misc/version.c.o
+[ 99%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_sse.asm.o
+[100%] Linking C static library libisal.a
+[100%] Built target isal
+-- Configuring done (2.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/libdeflate-clang
+[  8%] Building C object CMakeFiles/libdeflate_static.dir/lib/x86/cpu_features.c.o
+[ 16%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_compress.c.o
+[ 25%] Building C object CMakeFiles/libdeflate_static.dir/lib/arm/cpu_features.c.o
+[ 33%] Building C object CMakeFiles/libdeflate_static.dir/lib/utils.c.o
+[ 41%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_decompress.c.o
+[ 50%] Building C object CMakeFiles/libdeflate_static.dir/lib/adler32.c.o
+[ 58%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_compress.c.o
+[ 66%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_decompress.c.o
+[ 75%] Building C object CMakeFiles/libdeflate_static.dir/lib/crc32.c.o
+[ 83%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_compress.c.o
+[ 91%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_decompress.c.o
+[100%] Linking C static library libdeflate.a
+[100%] Built target libdeflate_static
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-clang
+[  6%] Building C object CMakeFiles/zlibstatic.dir/compress.c.o
+[ 12%] Building C object CMakeFiles/zlibstatic.dir/adler32.c.o
+[ 18%] Building C object CMakeFiles/zlibstatic.dir/deflate.c.o
+[ 25%] Building C object CMakeFiles/zlibstatic.dir/gzclose.c.o
+[ 31%] Building C object CMakeFiles/zlibstatic.dir/crc32.c.o
+[ 37%] Building C object CMakeFiles/zlibstatic.dir/gzlib.c.o
+[ 43%] Building C object CMakeFiles/zlibstatic.dir/gzwrite.c.o
+[ 50%] Building C object CMakeFiles/zlibstatic.dir/gzread.c.o
+[ 56%] Building C object CMakeFiles/zlibstatic.dir/infback.c.o
+[ 62%] Building C object CMakeFiles/zlibstatic.dir/inflate.c.o
+[ 68%] Building C object CMakeFiles/zlibstatic.dir/inftrees.c.o
+[ 75%] Building C object CMakeFiles/zlibstatic.dir/inffast.c.o
+[ 81%] Building C object CMakeFiles/zlibstatic.dir/trees.c.o
+[ 87%] Building C object CMakeFiles/zlibstatic.dir/uncompr.c.o
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/zutil.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlibstatic
+-- Configuring done (5.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-clang
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[  8%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[ 18%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[ 96%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+make-streams.js 2 left
+make-streams.js 1 left
+time-batch.js 6 left
+time-batch.js 5 left
+time-batch.js 4 left
+time-batch.js 3 left
+time-batch.js 2 left
+time-batch.js 1 left
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/zlib-native/build/isa-l-gcc
+[  1%] Building C object CMakeFiles/isal.dir/erasure_code/ec_highlevel_func.c.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_sse.asm.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_sse.asm.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx.asm.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2.asm.o
+[  3%] Building C object CMakeFiles/isal.dir/erasure_code/ec_base.c.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx2_gfni.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_sse.asm.o
+[  7%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_sse.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_sse.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx.asm.o
+[ 11%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2.asm.o
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/erasure_code/ec_highlevel_func.c: In function 'ec_encode_data_update_avx2':
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/erasure_code/ec_highlevel_func.c:698:1: warning: '/tmp/zlib-native/build/isa-l-gcc/profile/#tmp#zlib-native#build#isa-l-gcc#CMakeFiles#isal.dir#erasure_code#ec_highlevel_func.c.gcda' profile count data file not found [-Wmissing-profile]
+  698 | }
+      | ^
+[ 11%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2.asm.o
+[ 12%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx2.asm.o
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/erasure_code/ec_base.c: In function 'gf_vect_mul_base':
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/erasure_code/ec_base.c:358:1: warning: '/tmp/zlib-native/build/isa-l-gcc/profile/#tmp#zlib-native#build#isa-l-gcc#CMakeFiles#isal.dir#erasure_code#ec_base.c.gcda' profile count data file not found [-Wmissing-profile]
+  358 | }
+      | ^
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx2.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_sse.asm.o
+[ 16%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_sse.asm.o
+[ 16%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_sse.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2.asm.o
+[ 22%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2.asm.o
+[ 22%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx2.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2_gfni.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/ec_multibinary.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2_gfni.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2_gfni.asm.o
+[ 29%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512.asm.o
+[ 31%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2_gfni.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512_gfni.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512_gfni.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512_gfni.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512_gfni.asm.o
+[ 43%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512_gfni.asm.o
+[ 43%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512_gfni.asm.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_sse.asm.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_sse.asm.o
+[ 45%] Building C object CMakeFiles/isal.dir/raid/raid_base.c.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_check_sse.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_check_sse.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2_gfni.asm.o
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/raid/raid_base.c: In function 'xor_check_base':
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/raid/raid_base.c:142:1: warning: '/tmp/zlib-native/build/isa-l-gcc/profile/#tmp#zlib-native#build#isa-l-gcc#CMakeFiles#isal.dir#raid#raid_base.c.gcda' profile count data file not found [-Wmissing-profile]
+  142 | }
+      | ^
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx512.asm.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512.asm.o
+[ 51%] Building C object CMakeFiles/isal.dir/crc/crc_base.c.o
+[ 51%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512_gfni.asm.o
+[ 52%] Building ASM_NASM object CMakeFiles/isal.dir/raid/raid_multibinary.asm.o
+[ 52%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_01.asm.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc64_base.c.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_avx2.asm.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_const.asm.o
+[ 55%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_by16_10.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4_02.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_01.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_by16_10.asm.o
+[ 57%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_avx2.asm.o
+[ 58%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_01.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by8_02.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by16_10.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_avx2.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_multibinary.asm.o
+[ 61%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by8.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_avx2.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by16_10.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by8.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by16_10.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_avx2.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_avx2.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by8.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by16_10.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by8.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by8.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_avx2.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by16_10.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_avx2.asm.o
+[ 70%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_avx2.asm.o
+[ 70%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by16_10.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by8.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by16_10.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by8.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_avx2.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by16_10.asm.o
+[ 74%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by16_10.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_avx2.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by8.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by8.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_avx2.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by16_10.asm.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip.c.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip_base.c.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_base.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/hufftables_c.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/adler32_base.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/flatten_ll.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_body.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/encode_df.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/huff_codes.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/igzip_inflate.c.o
+[ 83%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_body.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_finish.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_body_h1_gr_bt.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_finish.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/rfc1951_lookup.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_sse.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_multibinary.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_avx2_4.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_01.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_04.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_01.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_04.asm.o
+[ 90%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_inflate_multibinary.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_06.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_04.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/proc_heap.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_deflate_hash.asm.o
+[ 93%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_04.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_06.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_04.asm.o
+[ 95%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_06.asm.o
+[ 95%] Building C object CMakeFiles/isal.dir/mem/mem_zero_detect_base.c.o
+[ 96%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx2.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx512.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx.asm.o
+[ 98%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_sse.asm.o
+[ 98%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_multibinary.asm.o
+[ 99%] Building C object CMakeFiles/isal.dir/misc/version.c.o
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/mem/mem_zero_detect_base.c: In function 'mem_zero_detect_base':
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/mem/mem_zero_detect_base.c:70:1: warning: '/tmp/zlib-native/build/isa-l-gcc/profile/#tmp#zlib-native#build#isa-l-gcc#CMakeFiles#isal.dir#mem#mem_zero_detect_base.c.gcda' profile count data file not found [-Wmissing-profile]
+   70 | }
+      | ^
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/misc/version.c: In function 'isal_get_version':
+/tmp/zlib-native/sources/isa-l/isa-l-2.32.1/misc/version.c:47:1: warning: '/tmp/zlib-native/build/isa-l-gcc/profile/#tmp#zlib-native#build#isa-l-gcc#CMakeFiles#isal.dir#misc#version.c.gcda' profile count data file not found [-Wmissing-profile]
+   47 | }
+      | ^
+[100%] Linking C static library libisal.a
+[100%] Built target isal
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/libdeflate-gcc
+[  8%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_decompress.c.o
+[ 16%] Building C object CMakeFiles/libdeflate_static.dir/lib/utils.c.o
+[ 25%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_compress.c.o
+[ 33%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_decompress.c.o
+[ 41%] Building C object CMakeFiles/libdeflate_static.dir/lib/adler32.c.o
+[ 50%] Building C object CMakeFiles/libdeflate_static.dir/lib/arm/cpu_features.c.o
+[ 58%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_compress.c.o
+[ 66%] Building C object CMakeFiles/libdeflate_static.dir/lib/x86/cpu_features.c.o
+[ 75%] Building C object CMakeFiles/libdeflate_static.dir/lib/crc32.c.o
+[ 83%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_compress.c.o
+[ 91%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_decompress.c.o
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/gzip_compress.c: In function 'libdeflate_gzip_compress_bound':
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/gzip_compress.c:90:1: warning: '/tmp/zlib-native/build/libdeflate-gcc/profile/#tmp#zlib-native#build#libdeflate-gcc#CMakeFiles#libdeflate_static.dir#lib#gzip_compress.c.gcda' profile count data file not found [-Wmissing-profile]
+   90 | }
+      | ^
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/gzip_decompress.c: In function 'libdeflate_gzip_decompress':
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/gzip_decompress.c:144:1: warning: '/tmp/zlib-native/build/libdeflate-gcc/profile/#tmp#zlib-native#build#libdeflate-gcc#CMakeFiles#libdeflate_static.dir#lib#gzip_decompress.c.gcda' profile count data file not found [-Wmissing-profile]
+  144 | }
+      | ^
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/crc32.c: In function 'libdeflate_crc32':
+/tmp/zlib-native/sources/libdeflate/libdeflate-1.26/lib/crc32.c:262:1: warning: '/tmp/zlib-native/build/libdeflate-gcc/profile/#tmp#zlib-native#build#libdeflate-gcc#CMakeFiles#libdeflate_static.dir#lib#crc32.c.gcda' profile count data file not found [-Wmissing-profile]
+  262 | }
+      | ^
+[100%] Linking C static library libdeflate.a
+[100%] Built target libdeflate_static
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-gcc
+[  6%] Building C object CMakeFiles/zlibstatic.dir/deflate.c.o
+[ 12%] Building C object CMakeFiles/zlibstatic.dir/compress.c.o
+[ 18%] Building C object CMakeFiles/zlibstatic.dir/crc32.c.o
+[ 25%] Building C object CMakeFiles/zlibstatic.dir/adler32.c.o
+[ 37%] Building C object CMakeFiles/zlibstatic.dir/gzclose.c.o
+[ 37%] Building C object CMakeFiles/zlibstatic.dir/gzlib.c.o
+[ 43%] Building C object CMakeFiles/zlibstatic.dir/gzread.c.o
+[ 50%] Building C object CMakeFiles/zlibstatic.dir/gzwrite.c.o
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzclose.c: In function 'gzclose':
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzclose.c:23:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#gzclose.c.gcda' profile count data file not found [-Wmissing-profile]
+   23 | }
+      | ^
+[ 56%] Building C object CMakeFiles/zlibstatic.dir/inflate.c.o
+/tmp/zlib-native/sources/zlib/zlib-1.4/compress.c: In function 'compressBound':
+/tmp/zlib-native/sources/zlib/zlib-1.4/compress.c:99:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#compress.c.gcda' profile count data file not found [-Wmissing-profile]
+   99 | }
+      | ^
+[ 62%] Building C object CMakeFiles/zlibstatic.dir/infback.c.o
+[ 68%] Building C object CMakeFiles/zlibstatic.dir/inftrees.c.o
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzlib.c: In function 'gz_intmax':
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzlib.c:609:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#gzlib.c.gcda' profile count data file not found [-Wmissing-profile]
+  609 | }
+      | ^
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzread.c: In function 'gzclose_r':
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzread.c:727:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#gzread.c.gcda' profile count data file not found [-Wmissing-profile]
+  727 | }
+      | ^
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzwrite.c: In function 'gzclose_w':
+/tmp/zlib-native/sources/zlib/zlib-1.4/gzwrite.c:735:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#gzwrite.c.gcda' profile count data file not found [-Wmissing-profile]
+  735 | }
+      | ^
+[ 75%] Building C object CMakeFiles/zlibstatic.dir/inffast.c.o
+[ 81%] Building C object CMakeFiles/zlibstatic.dir/trees.c.o
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/zutil.c.o
+/tmp/zlib-native/sources/zlib/zlib-1.4/infback.c: In function 'inflateBackEnd':
+/tmp/zlib-native/sources/zlib/zlib-1.4/infback.c:579:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#infback.c.gcda' profile count data file not found [-Wmissing-profile]
+  579 | }
+      | ^
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/uncompr.c.o
+/tmp/zlib-native/sources/zlib/zlib-1.4/uncompr.c: In function 'uncompress':
+/tmp/zlib-native/sources/zlib/zlib-1.4/uncompr.c:101:1: warning: '/tmp/zlib-native/build/zlib-gcc/profile/#tmp#zlib-native#build#zlib-gcc#CMakeFiles#zlibstatic.dir#uncompr.c.gcda' profile count data file not found [-Wmissing-profile]
+  101 | }
+      | ^
+[100%] Linking C static library libz.a
+[100%] Built target zlibstatic
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-gcc
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[  8%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 14%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[ 18%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/compress.c: In function 'compressBound':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/compress.c:98:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#compress.c.gcda' profile count data file not found [-Wmissing-profile]
+   98 | }
+      | ^
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/adler32.c: In function 'adler32_combine64':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/adler32.c:64:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#adler32.c.gcda' profile count data file not found [-Wmissing-profile]
+   64 | }
+      | ^
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/crc32_braid_comb.c: In function 'crc32_combine_op':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/crc32_braid_comb.c:43:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#crc32_braid_comb.c.gcda' profile count data file not found [-Wmissing-profile]
+   43 | }
+      | ^
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/infback.c: In function 'inflateBackEnd':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/infback.c:522:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#infback.c.gcda' profile count data file not found [-Wmissing-profile]
+  522 | }
+      | ^
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/uncompr.c: In function 'uncompress':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/uncompr.c:80:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#uncompr.c.gcda' profile count data file not found [-Wmissing-profile]
+   80 | }
+      | ^
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 60%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzlib.c: In function 'gz_intmax':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzlib.c:590:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#gzlib.c.gcda' profile count data file not found [-Wmissing-profile]
+  590 | }
+      | ^
+[ 96%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzwrite.c: In function 'gzclose_w':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzwrite.c:509:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#gzwrite.c.gcda' profile count data file not found [-Wmissing-profile]
+  509 | }
+      | ^
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzread.c: In function 'gzclose_r':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzread.c:606:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc/profile/#tmp#zlib-native#build#zlib-ng-gcc#CMakeFiles#zlib-ng.dir#gzread.c.gcda' profile count data file not found [-Wmissing-profile]
+  606 | }
+      | ^
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-gcc-no-lto
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[  8%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 14%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/compress.c: In function 'compressBound':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/compress.c:98:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#compress.c.gcda' profile count data file not found [-Wmissing-profile]
+   98 | }
+      | ^
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/adler32.c: In function 'adler32_combine64':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/adler32.c:64:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#adler32.c.gcda' profile count data file not found [-Wmissing-profile]
+   64 | }
+      | ^
+[ 18%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/crc32_braid_comb.c: In function 'crc32_combine_op':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/crc32_braid_comb.c:43:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#crc32_braid_comb.c.gcda' profile count data file not found [-Wmissing-profile]
+   43 | }
+      | ^
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/infback.c: In function 'inflateBackEnd':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/infback.c:522:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#infback.c.gcda' profile count data file not found [-Wmissing-profile]
+  522 | }
+      | ^
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/uncompr.c: In function 'uncompress':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/uncompr.c:80:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#uncompr.c.gcda' profile count data file not found [-Wmissing-profile]
+   80 | }
+      | ^
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 60%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzlib.c: In function 'gz_intmax':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzlib.c:590:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#gzlib.c.gcda' profile count data file not found [-Wmissing-profile]
+  590 | }
+      | ^
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzwrite.c: In function 'gzclose_w':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzread.c: In function 'gzclose_r':
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzread.c:606:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#gzread.c.gcda' profile count data file not found [-Wmissing-profile]
+  606 | }
+      | ^
+/tmp/zlib-native/sources/zlib-ng/zlib-ng-2.3.3/gzwrite.c:509:1: warning: '/tmp/zlib-native/build/zlib-ng-gcc-no-lto/profile/#tmp#zlib-native#build#zlib-ng-gcc-no-lto#CMakeFiles#zlib-ng.dir#gzwrite.c.gcda' profile count data file not found [-Wmissing-profile]
+  509 | }
+      | ^
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/isa-l-clang
+[  1%] Building C object CMakeFiles/isal.dir/erasure_code/ec_highlevel_func.c.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_sse.asm.o
+[  2%] Building C object CMakeFiles/isal.dir/erasure_code/ec_base.c.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx2_gfni.asm.o
+[  2%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_sse.asm.o
+[  3%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mul_avx.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx.asm.o
+[  4%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_sse.asm.o
+[  5%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_sse.asm.o
+[  6%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_sse.asm.o
+[  7%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_sse.asm.o
+[  7%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx.asm.o
+[  8%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_sse.asm.o
+[  9%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx.asm.o
+[ 10%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx.asm.o
+[ 11%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2.asm.o
+[ 12%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx2.asm.o
+[ 12%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx2.asm.o
+[ 13%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_sse.asm.o
+[ 14%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_sse.asm.o
+[ 15%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_sse.asm.o
+[ 16%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_sse.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_sse.asm.o
+[ 17%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx.asm.o
+[ 18%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx.asm.o
+[ 19%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx.asm.o
+[ 20%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2.asm.o
+[ 21%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2.asm.o
+[ 22%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2.asm.o
+[ 23%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx2.asm.o
+[ 24%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/ec_multibinary.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx2_gfni.asm.o
+[ 25%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx2_gfni.asm.o
+[ 26%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx2_gfni.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512.asm.o
+[ 27%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx2_gfni.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx2_gfni.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512.asm.o
+[ 28%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512.asm.o
+[ 29%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512.asm.o
+[ 30%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512.asm.o
+[ 31%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512.asm.o
+[ 32%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx512_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_dot_prod_avx2_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx512_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx2_gfni.asm.o
+[ 33%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_dot_prod_avx512_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_dot_prod_avx2_gfni.asm.o
+[ 34%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_dot_prod_avx512_gfni.asm.o
+[ 35%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_dot_prod_avx512_gfni.asm.o
+[ 36%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_dot_prod_avx512_gfni.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512.asm.o
+[ 37%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512.asm.o
+[ 38%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512.asm.o
+[ 39%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_vect_mad_avx512_gfni.asm.o
+[ 40%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512.asm.o
+[ 41%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_3vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_2vect_mad_avx512_gfni.asm.o
+[ 42%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_4vect_mad_avx512_gfni.asm.o
+[ 43%] Building C object CMakeFiles/isal.dir/raid/raid_base.c.o
+[ 43%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_6vect_mad_avx512_gfni.asm.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/erasure_code/gf_5vect_mad_avx512_gfni.asm.o
+[ 44%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_sse.asm.o
+[ 45%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_check_sse.asm.o
+[ 46%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_sse.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx.asm.o
+[ 47%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_check_sse.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2.asm.o
+[ 48%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx2_gfni.asm.o
+[ 49%] Building ASM_NASM object CMakeFiles/isal.dir/raid/xor_gen_avx512.asm.o
+[ 49%] Building C object CMakeFiles/isal.dir/crc/crc64_base.c.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_const.asm.o
+[ 50%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512_gfni.asm.o
+[ 51%] Building ASM_NASM object CMakeFiles/isal.dir/raid/pq_gen_avx512.asm.o
+[ 52%] Building C object CMakeFiles/isal.dir/crc/crc_base.c.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/raid/raid_multibinary.asm.o
+[ 53%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_01.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_avx2.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4.asm.o
+[ 54%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_01.asm.o
+[ 55%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_by16_10.asm.o
+[ 56%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc16_t10dif_copy_by4_02.asm.o
+[ 57%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_avx2.asm.o
+[ 58%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_01.asm.o
+[ 58%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_ieee_by16_10.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by8_02.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_by16_10.asm.o
+[ 59%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc_multibinary.asm.o
+[ 60%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_iscsi_avx2.asm.o
+[ 61%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by8.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_avx2.asm.o
+[ 62%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_refl_by16_10.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by8.asm.o
+[ 63%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_avx2.asm.o
+[ 64%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by8.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_ecma_norm_by16_10.asm.o
+[ 65%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_avx2.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_refl_by16_10.asm.o
+[ 66%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by8.asm.o
+[ 67%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_by16_10.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_iso_norm_avx2.asm.o
+[ 68%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by8.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_avx2.asm.o
+[ 69%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_refl_by16_10.asm.o
+[ 70%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_avx2.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by8.asm.o
+[ 71%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_jones_norm_by16_10.asm.o
+[ 72%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by8.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_by16_10.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_refl_avx2.asm.o
+[ 73%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by8.asm.o
+[ 74%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_avx2.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc64_rocksoft_norm_by16_10.asm.o
+[ 75%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by8.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_avx2.asm.o
+[ 76%] Building ASM_NASM object CMakeFiles/isal.dir/crc/crc32_gzip_refl_by16_10.asm.o
+[ 77%] Building C object CMakeFiles/isal.dir/igzip/igzip.c.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/hufftables_c.c.o
+[ 78%] Building C object CMakeFiles/isal.dir/igzip/igzip_base.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_base.c.o
+[ 79%] Building C object CMakeFiles/isal.dir/igzip/adler32_base.c.o
+[ 80%] Building C object CMakeFiles/isal.dir/igzip/flatten_ll.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/encode_df.c.o
+[ 81%] Building C object CMakeFiles/isal.dir/igzip/igzip_icf_body.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/huff_codes.c.o
+[ 82%] Building C object CMakeFiles/isal.dir/igzip/igzip_inflate.c.o
+[ 83%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_body.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_finish.asm.o
+[ 84%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_body_h1_gr_bt.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_icf_finish.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/rfc1951_lookup.asm.o
+[ 85%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_avx2_4.asm.o
+[ 86%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_multibinary.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/adler32_sse.asm.o
+[ 87%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_04.asm.o
+[ 88%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_update_histogram_01.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_01.asm.o
+[ 89%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_decode_block_stateless_04.asm.o
+[ 90%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_inflate_multibinary.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_04.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/encode_df_06.asm.o
+[ 91%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_deflate_hash.asm.o
+[ 92%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/proc_heap.asm.o
+[ 93%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_06.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_gen_icf_map_lh1_04.asm.o
+[ 94%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_04.asm.o
+[ 95%] Building ASM_NASM object CMakeFiles/isal.dir/igzip/igzip_set_long_icf_fg_06.asm.o
+[ 95%] Building C object CMakeFiles/isal.dir/mem/mem_zero_detect_base.c.o
+[ 96%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx512.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx2.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_multibinary.asm.o
+[ 97%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_avx.asm.o
+[ 98%] Building ASM_NASM object CMakeFiles/isal.dir/mem/mem_zero_detect_sse.asm.o
+[ 99%] Building C object CMakeFiles/isal.dir/misc/version.c.o
+[100%] Linking C static library libisal.a
+[100%] Built target isal
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/libdeflate-clang
+[  8%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_compress.c.o
+[ 16%] Building C object CMakeFiles/libdeflate_static.dir/lib/arm/cpu_features.c.o
+[ 25%] Building C object CMakeFiles/libdeflate_static.dir/lib/utils.c.o
+[ 33%] Building C object CMakeFiles/libdeflate_static.dir/lib/deflate_decompress.c.o
+[ 41%] Building C object CMakeFiles/libdeflate_static.dir/lib/x86/cpu_features.c.o
+[ 50%] Building C object CMakeFiles/libdeflate_static.dir/lib/adler32.c.o
+[ 66%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_compress.c.o
+[ 66%] Building C object CMakeFiles/libdeflate_static.dir/lib/zlib_decompress.c.o
+[ 75%] Building C object CMakeFiles/libdeflate_static.dir/lib/crc32.c.o
+[ 83%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_compress.c.o
+[ 91%] Building C object CMakeFiles/libdeflate_static.dir/lib/gzip_decompress.c.o
+[100%] Linking C static library libdeflate.a
+[100%] Built target libdeflate_static
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-clang
+[  6%] Building C object CMakeFiles/zlibstatic.dir/adler32.c.o
+[ 12%] Building C object CMakeFiles/zlibstatic.dir/crc32.c.o
+[ 25%] Building C object CMakeFiles/zlibstatic.dir/gzclose.c.o
+[ 25%] Building C object CMakeFiles/zlibstatic.dir/deflate.c.o
+[ 31%] Building C object CMakeFiles/zlibstatic.dir/compress.c.o
+[ 37%] Building C object CMakeFiles/zlibstatic.dir/gzlib.c.o
+[ 43%] Building C object CMakeFiles/zlibstatic.dir/gzread.c.o
+[ 50%] Building C object CMakeFiles/zlibstatic.dir/gzwrite.c.o
+[ 56%] Building C object CMakeFiles/zlibstatic.dir/inflate.c.o
+[ 62%] Building C object CMakeFiles/zlibstatic.dir/infback.c.o
+[ 68%] Building C object CMakeFiles/zlibstatic.dir/inftrees.c.o
+[ 75%] Building C object CMakeFiles/zlibstatic.dir/inffast.c.o
+[ 81%] Building C object CMakeFiles/zlibstatic.dir/trees.c.o
+[ 87%] Building C object CMakeFiles/zlibstatic.dir/uncompr.c.o
+[ 93%] Building C object CMakeFiles/zlibstatic.dir/zutil.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlibstatic
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/zlib-native/build/zlib-ng-clang
+[  2%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[  4%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[  6%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[  8%] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[ 10%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[ 12%] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[ 14%] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[ 16%] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[ 20%] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[ 22%] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[ 24%] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[ 26%] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[ 28%] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[ 30%] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[ 32%] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[ 34%] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[ 36%] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[ 38%] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[ 40%] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[ 42%] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[ 44%] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[ 46%] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[ 48%] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[ 50%] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+[ 52%] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[ 54%] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[ 56%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/x86_features.c.o
+[ 58%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse2.c.o
+[ 60%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_sse2.c.o
+[ 62%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_sse2.c.o
+[ 64%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_sse2.c.o
+[ 66%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_ssse3.c.o
+[ 68%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_ssse3.c.o
+[ 70%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chorba_sse41.c.o
+[ 72%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_sse42.c.o
+[ 74%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_pclmulqdq.c.o
+[ 76%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/slide_hash_avx2.c.o
+[ 78%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx2.c.o
+[ 80%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx2.c.o
+[ 82%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx2.c.o
+[ 84%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512.c.o
+[ 86%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/chunkset_avx512.c.o
+[ 88%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/compare256_avx512.c.o
+[ 90%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/adler32_avx512_vnni.c.o
+[ 92%] Building C object CMakeFiles/zlib-ng.dir/arch/x86/crc32_vpclmulqdq.c.o
+[ 94%] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[ 96%] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[ 98%] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[100%] Linking C static library libz.a
+[100%] Built target zlib-ng
+13:52:54 measure.js
+make-streams.js 13 left
+make-streams.js 12 left
+make-streams.js 11 left
+make-streams.js 10 left
+make-streams.js 9 left
+make-streams.js 8 left
+make-streams.js 7 left
+make-streams.js 6 left
+make-streams.js 5 left
+make-streams.js 4 left
+make-streams.js 3 left
+make-streams.js 2 left
+make-streams.js 1 left
+time-batch.js 117 left
+time-batch.js 116 left
+time-batch.js 115 left
+time-batch.js 114 left
+time-batch.js 113 left
+time-batch.js 112 left
+time-batch.js 111 left
+time-batch.js 110 left
+time-batch.js 109 left
+time-batch.js 108 left
+time-batch.js 107 left
+time-batch.js 106 left
+time-batch.js 105 left
+time-batch.js 104 left
+time-batch.js 103 left

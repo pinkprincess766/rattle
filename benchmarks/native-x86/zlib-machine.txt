@@ -1,0 +1,82 @@
+CORES=1 REPEATS=3 FILES= PROGRAMS=
+MIRROR= RUN_UNDER=
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) Processor
+CPU family:                              6
+Model:                                   207
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                2
+BogoMIPS:                                4800.00
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc pebs bts rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq dtes64 ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch cpuid_fault ssbd ibrs ibpb stibp ibrs_enhanced fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 wbnoinvd arat avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect cldemote movdiri movdir64b fsrm md_clear serialize tsxldtrk amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               192 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                8 MiB (4 instances)
+L3 cache:                                320 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; TSX disabled
+Vulnerability Vmscape:                   Not affected
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE
+  0    0      0    0 0:0:0:0          yes
+  1    0      0    1 1:1:1:0          yes
+  2    0      0    2 2:2:2:0          yes
+  3    0      0    3 3:3:3:0          yes
+MemTotal:       16387336 kB
+6.12.120+
+glibc 2.39
+/sys/kernel/mm/transparent_hugepage/enabled:always [madvise] never
+/sys/kernel/mm/transparent_hugepage/defrag:always defer defer+madvise [madvise] never
+8697b9a3f853531481b67801f380911a8c5ef3487f3070ecba9a0f35b0044ce5  programs/isa-l-clang
+47819d3f882dceb74b5c715c454e671280105407973cac7e42e15a72f2e70897  programs/isa-l-gcc
+ac85b2079f4a43f1fb8c846d900899862a4e2f906dccd3a7a63e1be9d5a97af5  programs/lean-zip
+a534f3862ec9cbeb3469377d8a679404e0472748fecca389c263158ad708f05a  programs/lean-zip-pgo-clang
+e774ecdf2b48b0e3bdc86c5d01e5acf895f64bda70a797760fbf8fc84a27daae  programs/lean-zip-pgo-gcc
+f097bb575228be87e25ca559d80b320dc5c9bc8b06a36b09c9ff2769044dc09c  programs/libdeflate-clang
+f33752e93026fa3990e61bb425ef89201ee342dd996bede5dc561a9eb3602b32  programs/libdeflate-gcc
+b1fd86e6eb7e318b08979637b01c720d90bbb14270fd90ebdb7b4cd259de68ab  programs/miniz_oxide
+8cd9c9f6383acd2ce65a82634cf020cef479115abbe2eeae9b266d799378c823  programs/rattle-assembly
+234b4852d3380f185ca1e8ad44ea0918f3574f7b0f63ced1a11da76a83e90856  programs/rattle-faster
+a0a14f6010da6812a9fe7fb283d0991f7110252bbed77ae688bdbec46fe2daab  programs/rattle-lean-zip
+170146194558a7d545404c0b837286669e3b146fa5730e0edb4a133d76d5c5f5  programs/zlib-clang
+50fb64c52beed9a3b647d36f7bffbcc70d742e14fbb8d0b8bf0976c1718fbeda  programs/zlib-gcc
+4038d5f7869598f163da5b15bf63cc16f0d253ae9da2c5e35aed1659d923ad14  programs/zlib-ng-clang
+0328a67429a9dd4970dbd1b29eef8c6e8722e0c1bc0ea42e55a3891d66fa3337  programs/zlib-ng-gcc
+aacfea0cc6f1a6201dbedf74b09e32cd0ae1b4e759b82964da36c6b83d1dbf95  programs/zlib-ng-gcc-no-lto
+f88f8124f88e9ebeafa9c7aa4678c5063669e69dfd41f80d27a440ffad95790a  programs/zlib-rs
+Mon Dec 28 01:52:54 PM UTC 2026
+2.33 2.22 1.82 1/294 406578
+2400.000 2400.000 2400.000 2400.000
+/sys/fs/cgroup/cpu.stat:usage_usec 81979177443
+/sys/fs/cgroup/cpu.stat:user_usec 73187249896
+/sys/fs/cgroup/cpu.stat:system_usec 8791927547
+/sys/fs/cgroup/cpu.stat:nice_usec 0
+/sys/fs/cgroup/cpu.stat:nr_periods 0
+/sys/fs/cgroup/cpu.stat:nr_throttled 0
+/sys/fs/cgroup/cpu.stat:throttled_usec 0
+/sys/fs/cgroup/cpu.stat:nr_bursts 0
+/sys/fs/cgroup/cpu.stat:burst_usec 0
